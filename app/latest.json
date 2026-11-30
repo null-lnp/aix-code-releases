@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.31.0",
-  "notes": "- The main chat shows **Waiting on agents** while ordinary helpers or swarm workers are still working. Available desks don’t count, and approvals and usage limits retain their own status.\n- Make the live Board specific to `/swarm`; ordinary helpers remain ordinary background work and still finish when they report. Swarm managers can release a worker while retaining its checkpoint, retarget its model or effort at a safe step, or explicitly retry a failed/interrupted checkpoint with `resume_id` without replaying completed tools. There is no hard-coded worker or follow-up count limit.\n- Compose `/goal` and `/swarm` with `/goal /swarm <task>` or `/swarm /goal <task>` to keep one team across goal rounds and audit worker evidence before completing the goal.\n- Keep model reasoning effort independent from delegation. `/effort ultra` selects native Ultra reasoning only where supported; `/ultra` enables proactive delegation, while `/delegate on` grants subagent permission for the session without enabling proactive delegation.",
-  "pub_date": "2026-11-25T16:37:58.389Z",
-  "tag": "app-v0.31.0",
+  "version": "0.32.0",
+  "notes": "- Continue a Google Antigravity chat on the selected Aix provider and model with `/resume-antigravity`. Open the same project folder to pick an indexed chat, or choose a transcript JSONL or exported Markdown file. Native imports keep visible turns, the latest checkpoint and available task, plan and walkthrough artifacts. The original chat stays unchanged; no Google sign-in or model call is needed to import.",
+  "pub_date": "2026-11-30T16:29:01.469Z",
+  "tag": "app-v0.32.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajNYZkJ6YTlnakhVby9sZHpLeW40TDJyNUFtYjRnOUJyYzVoVm90M0RwVnRac0RacGx3TXZPTWs2VEUzelRncXFvNEhCMmd0MzFuaGV3UnQ4TGo3eWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjI0MzY2CWZpbGU6QWl4IENvZGVfMC4zMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMxLjAKUzZCR0JvZU9UU3U3bWR3QXdzTFNnY21JdWF0bnRpRWoxaG83NWhoM3FyOHVnaGFrS3FPYUROaGJnODQ5eVNNenNMMGpWejFOaVp0dm9uRUZZOFVQQmc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.31.0/aix-code-0.31.0-x64-setup.exe",
-      "sha256": "9dc3c39f553989645a96ea38fe5f19e63db887c18fcd7afc9f14163faf0f5eb6"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aandISEpvYkRMQVV0RG0xeDk4Z0Z4TW45VTRKbzk4Z3poQ1g1a2o1SFlQT3FTZ2c2TFptZTJaRG9uazgwK1NUSHVZN1BIYzR1bjZ0L2xrUFgwQTBpYVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2MTQxCWZpbGU6QWl4IENvZGVfMC4zMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMyLjAKVFh4Smg3ajJqcCtnOEpmM2JIcnhSWHJNbmFoYmFtaXhTaWk1ZGVJZE9RaHI3dCtxbUxZK1hVYlJOTjlCeFhlOHc5N3c0VlZvV082MGJyUnhuN3FMQWc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.32.0/aix-code-0.32.0-x64-setup.exe",
+      "sha256": "425f337a83e149e490c1046ec8e8c2e94481803d95bd0e4e9c57df801c8d8601"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajNYZkJ6YTlnakhVby9sZHpLeW40TDJyNUFtYjRnOUJyYzVoVm90M0RwVnRac0RacGx3TXZPTWs2VEUzelRncXFvNEhCMmd0MzFuaGV3UnQ4TGo3eWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjI0MzY2CWZpbGU6QWl4IENvZGVfMC4zMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMxLjAKUzZCR0JvZU9UU3U3bWR3QXdzTFNnY21JdWF0bnRpRWoxaG83NWhoM3FyOHVnaGFrS3FPYUROaGJnODQ5eVNNenNMMGpWejFOaVp0dm9uRUZZOFVQQmc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.31.0/aix-code-0.31.0-x64-setup.exe",
-      "sha256": "9dc3c39f553989645a96ea38fe5f19e63db887c18fcd7afc9f14163faf0f5eb6"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aandISEpvYkRMQVV0RG0xeDk4Z0Z4TW45VTRKbzk4Z3poQ1g1a2o1SFlQT3FTZ2c2TFptZTJaRG9uazgwK1NUSHVZN1BIYzR1bjZ0L2xrUFgwQTBpYVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2MTQxCWZpbGU6QWl4IENvZGVfMC4zMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMyLjAKVFh4Smg3ajJqcCtnOEpmM2JIcnhSWHJNbmFoYmFtaXhTaWk1ZGVJZE9RaHI3dCtxbUxZK1hVYlJOTjlCeFhlOHc5N3c0VlZvV082MGJyUnhuN3FMQWc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.32.0/aix-code-0.32.0-x64-setup.exe",
+      "sha256": "425f337a83e149e490c1046ec8e8c2e94481803d95bd0e4e9c57df801c8d8601"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajA4ODlSWXdyMnoxKzlBa1BhdFN3K3hVKy8yRGlBUTZkYXJXQkFQNEVHbWhUWlRkM0pnd2RSQW9LWkxzOXBGZHc0K3JhYndITXF5M3JpVW9VSGlrbXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjI0MzY2CWZpbGU6QWl4IENvZGVfMC4zMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjMxLjAKcmxWUVJnOGZNdGI5MFZqcmVWaFl4NFM1Y3pKalhrRjdMaXRBSm9yUDBJWTRVM3J2R0JRL0VzK04vUWh2UjZtbGRNcDRtc01XTGVJYW9nQy80WFZURHc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.31.0/aix-code-0.31.0-x64.msi",
-      "sha256": "4f9189113185ae5bfb54aa982316df63a8ca74fe6ccd300f872f523f27fa4636"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanlwQklCbmJOb3FTekZDSXB1YjlIY2NUMDRNYW50RWg4NWlsOURCWk1QUDFJbjBpY3pKNjQrdFZPMFVUREZUNDR2WkpCajM4TEhOMWg4SlFMcXdSb0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2MTQxCWZpbGU6QWl4IENvZGVfMC4zMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjMyLjAKZFQ5d2VjWlhIMGtySGdmZ3lWR0YzVExVL2F6UmVZbmxlK2wwQnRWWEduU283bFh5Nm9sRVErSkJibk5sSmlzdzlHQVhzMWtlY3hxU3Zvd3VBUmM2Q3c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.32.0/aix-code-0.32.0-x64.msi",
+      "sha256": "4515d90d138be022b865dad03b5924152880f83da3cf42323495b5ad768e862a"
     }
   }
 }

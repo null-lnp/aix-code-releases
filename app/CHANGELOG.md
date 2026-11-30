@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.32.0 — 2026-11-30
+
+- Continue a Google Antigravity chat on the selected Aix provider and model with `/resume-antigravity`. Open the same project folder to pick an indexed chat, or choose a transcript JSONL or exported Markdown file. Native imports keep visible turns, the latest checkpoint and available task, plan and walkthrough artifacts. The original chat stays unchanged; no Google sign-in or model call is needed to import.
+
 ## v0.31.0 — 2026-11-25
 
 - The main chat shows **Waiting on agents** while ordinary helpers or swarm workers are still working. Available desks don’t count, and approvals and usage limits retain their own status.
