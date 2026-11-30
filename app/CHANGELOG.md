@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.33.0 — 2026-11-30
+
+- Quiet Office and swarm handoffs: findings and board mentions ride the next real step without waking idle workers. Named blockers and decisions notify their owner at a safe boundary. Both tools share delivery budgets, reject duplicate notes and bare acknowledgements, and no longer broadcast roster churn. The Board labels findings, blockers and decisions. User messages, assignments and completion reports keep their own delivery paths.
+
 ## v0.32.0 — 2026-11-30
 
 - Continue a Google Antigravity chat on the selected Aix provider and model with `/resume-antigravity`. Open the same project folder to pick an indexed chat, or choose a transcript JSONL or exported Markdown file. Native imports keep visible turns, the latest checkpoint and available task, plan and walkthrough artifacts. The original chat stays unchanged; no Google sign-in or model call is needed to import.
