@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.34.0 — 2026-11-30
+
+- `/resume-antigravity [id|path]` continues a local Google Antigravity chat on the current Aix provider and model. Pick a conversation for the current folder or import a transcript JSONL or Markdown export. Native imports preserve visible turns, the latest checkpoint and available task, plan and walkthrough artifacts without changing the source or replaying tools. Also available in Aix Code 0.32.0.
+
 ## v2.33.0 — 2026-11-25
 
 - Show **Waiting on agents** in the main chat when helpers are still working after the manager finishes its turn or while the swarm coordinator waits for reports. Idle desks do not count.
