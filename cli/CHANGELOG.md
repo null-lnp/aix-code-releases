@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.36.0 — 2026-11-30
+
+- Local Whisper voice typing: `/voice install` downloads and verifies the multilingual base model once (141 MiB). Use `/voice en`, `/voice pt`, `/voice auto` or **F4** to dictate into the editable composer; **F4** stops and **Esc** discards. Audio is kept in memory for at most 90 seconds of capture. No transcription API, translation or automatic sending. Also available in Aix Code 0.34.0.
+
 ## v2.35.0 — 2026-11-30
 
 - Office and swarm board now share per-sender delivery budgets and a read-once mention inbox. Routine findings wait for the recipient’s next step; only a named blocker or decision alerts an idle desk. Duplicate notes, bare acknowledgements and roster announcements no longer generate extra turns. User messages, explicit assignments and completion reports are exempt. Also available in Aix Code 0.33.0.

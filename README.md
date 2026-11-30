@@ -10,7 +10,7 @@ update manifests both apps read.
 | Product | Version | Released | Downloads |
 | --- | --- | --- | --- |
 | Aix Code | [0.33.0](https://github.com/null-lnp/aix-code-releases/releases/tag/app-v0.33.0) | 2026-11-30 | [aix-code-0.33.0-x64-setup.exe](https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.33.0/aix-code-0.33.0-x64-setup.exe) · [aix-code-0.33.0-x64.msi](https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.33.0/aix-code-0.33.0-x64.msi) |
-| aix CLI | [2.35.0](https://github.com/null-lnp/aix-code-releases/releases/tag/cli-v2.35.0) | 2026-11-30 | [aix-2.35.0-windows-x86_64.exe](https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.35.0/aix-2.35.0-windows-x86_64.exe) |
+| aix CLI | [2.36.0](https://github.com/null-lnp/aix-code-releases/releases/tag/cli-v2.36.0) | 2026-11-30 | [aix-2.36.0-windows-x86_64.exe](https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.36.0/aix-2.36.0-windows-x86_64.exe) |
 <!-- latest:end -->
 
 ## Install

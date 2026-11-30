@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.35.0",
-  "notes": "- Office and swarm board now share per-sender delivery budgets and a read-once mention inbox. Routine findings wait for the recipient’s next step; only a named blocker or decision alerts an idle desk. Duplicate notes, bare acknowledgements and roster announcements no longer generate extra turns. User messages, explicit assignments and completion reports are exempt. Also available in Aix Code 0.33.0.",
-  "pub_date": "2026-11-30T17:05:24.517Z",
-  "tag": "cli-v2.35.0",
+  "version": "2.36.0",
+  "notes": "- Local Whisper voice typing: `/voice install` downloads and verifies the multilingual base model once (141 MiB). Use `/voice en`, `/voice pt`, `/voice auto` or **F4** to dictate into the editable composer; **F4** stops and **Esc** discards. Audio is kept in memory for at most 90 seconds of capture. No transcription API, translation or automatic sending. Also available in Aix Code 0.34.0.",
+  "pub_date": "2026-11-30T21:06:34.419Z",
+  "tag": "cli-v2.36.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajRoYmhTS3kwVjBEY1h3dnZYcE4yUjE5Z3BkeE02aHNEZWRXZGtmeXoyQkRZV2k5THZKTkltMTg0MlRtR0xhMGtYMFBrYXk0RTFBbVcyLzV1dE5qR0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4MzI0CWZpbGU6YWl4LTIuMzUuMC13aW5kb3dzLXg4Nl82NC5leGUKaUZEWkNTMCttWXhxTUJ4RWdVNW5hNk1hS3pUWWN6bDdza3FJUEZpdEpzU0JLckNLc2lScDRoS05DUXFtSXg2VWdjQTVQaFdsR1A5RGcreXN5U1htQ1E9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.35.0/aix-2.35.0-windows-x86_64.exe",
-      "sha256": "2730d99cce4d2f38a52235bf899472ccd916cefcc6543b77e608e6cef7802449"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZPUVo5TUxQS0RSclVlbitUUTE5UTVobTEvQjlmVStIdDUrZC9ydmdHbENxRVh5aElhVzVBWjExT0tLVzIvUEVQbTk0ckNROWNVNy9Bd21oTFlvdHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcyNzk0CWZpbGU6YWl4LTIuMzYuMC13aW5kb3dzLXg4Nl82NC5leGUKVU45NHFCZmluSWRmSlZ6NDV0Unk0TTJPdmN3anlUdkR2WkZwOW52SjBCcENXd1ZoNm82bWlzdEJ0bUtMclZDWHdvN2Q4RHBYczBYRFYrOVZ2TDNNQUE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.36.0/aix-2.36.0-windows-x86_64.exe",
+      "sha256": "ac981dc27712e06532d1d663178bc36f14d4603479b346749d20576f2cfc4ce8"
     }
   }
 }
