@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.35.0 — 2026-11-30
+
+- Office and swarm board now share per-sender delivery budgets and a read-once mention inbox. Routine findings wait for the recipient’s next step; only a named blocker or decision alerts an idle desk. Duplicate notes, bare acknowledgements and roster announcements no longer generate extra turns. User messages, explicit assignments and completion reports are exempt. Also available in Aix Code 0.33.0.
+
 ## v2.34.0 — 2026-11-30
 
 - `/resume-antigravity [id|path]` continues a local Google Antigravity chat on the current Aix provider and model. Pick a conversation for the current folder or import a transcript JSONL or Markdown export. Native imports preserve visible turns, the latest checkpoint and available task, plan and walkthrough artifacts without changing the source or replaying tools. Also available in Aix Code 0.32.0.
