@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.34.0 — 2026-11-30
+
+- The composer now has offline **Voice typing** for English and Portuguese, with automatic language detection. Install the multilingual Whisper base model once (141 MiB), record up to 90 seconds, then stop to insert editable text or discard the recording. Nothing is automatically sent; transcription uses no provider quota. The same model powers aix CLI 2.36.0.
+
 ## v0.33.0 — 2026-11-30
 
 - Quiet Office and swarm handoffs: findings and board mentions ride the next real step without waking idle workers. Named blockers and decisions notify their owner at a safe boundary. Both tools share delivery budgets, reject duplicate notes and bare acknowledgements, and no longer broadcast roster churn. The Board labels findings, blockers and decisions. User messages, assignments and completion reports keep their own delivery paths.
