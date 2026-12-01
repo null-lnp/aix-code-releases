@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.35.0 — 2026-12-01
+
+- **Browser** opens websites in a native WebView2 pane beside the chat on Windows. Approve a site and `browser_use` returns visible text and named controls to vision and text-only models. Aix can follow same-origin links, activate named buttons, and fill ordinary fields. It uses the default browser user agent, an isolated profile, and no screenshots. Close the pane, revoke access, or finish the turn to end agent access.
+
 ## v0.34.0 — 2026-11-30
 
 - The composer now has offline **Voice typing** for English and Portuguese, with automatic language detection. Install the multilingual Whisper base model once (141 MiB), record up to 90 seconds, then stop to insert editable text or discard the recording. Nothing is automatically sent; transcription uses no provider quota. The same model powers aix CLI 2.36.0.

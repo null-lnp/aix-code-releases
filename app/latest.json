@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.34.0",
-  "notes": "- The composer now has offline **Voice typing** for English and Portuguese, with automatic language detection. Install the multilingual Whisper base model once (141 MiB), record up to 90 seconds, then stop to insert editable text or discard the recording. Nothing is automatically sent; transcription uses no provider quota. The same model powers aix CLI 2.36.0.",
-  "pub_date": "2026-11-30T21:17:57.362Z",
-  "tag": "app-v0.34.0",
+  "version": "0.35.0",
+  "notes": "- **Browser** opens websites in a native WebView2 pane beside the chat on Windows. Approve a site and `browser_use` returns visible text and named controls to vision and text-only models. Aix can follow same-origin links, activate named buttons, and fill ordinary fields. It uses the default browser user agent, an isolated profile, and no screenshots. Close the pane, revoke access, or finish the turn to end agent access.",
+  "pub_date": "2026-12-01T08:02:39.729Z",
+  "tag": "app-v0.35.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZHNGhwdW1kUVNUc3c2UGc4dFZ6c2RQQXJjRElRT3NJQ2U1L3JlTVBhYXJmVDNTRk5rL29vTVpkakEzRlNTcW5xU0NESHIvdTVRdTdkbDVRbnkvY0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDczNDc3CWZpbGU6QWl4IENvZGVfMC4zNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM0LjAKLysvQnlhS0FCRTF0Q3p4eE1ZSXdXOUlJOXlzcFVFSmlreHBRYlU5bW4wL2dzQjFQdFBiMElJSHdSRy8xc0ZRMWptSVUzdkwzTm9oS1BPRUtjY2hsQlE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.34.0/aix-code-0.34.0-x64-setup.exe",
-      "sha256": "63ce3d4c6fe194b1f4761a4275c38f6baa75bbad863eb44f7ff78b86365d097f"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aai8vUFVCNXBaTTdUZC9JR2NYdUNJMnE3RU5JYklZeG14QTRsb0hDaXJaTVh6OHl3ZXdrSm95di95RjJweHdKVWl6TGxuNzVaSFhpWDZYWHBsY09SZFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEyMTU5CWZpbGU6QWl4IENvZGVfMC4zNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM1LjAKZkdmS1FuS3MyQTAzWmtjUFd5dnUyM2VOZGRZZS9WcEwrRmo1K1BBclMxWG5oM2p2TDN2cm1SdGUrMVRqTzNRaUJRbUQwaFBEVFFPZkQ1TFFwYjVQRFE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.35.0/aix-code-0.35.0-x64-setup.exe",
+      "sha256": "11b8504d37f3906d655c6dbd38d2f07ba214cfce2d8478c45f1d8db1c02904e0"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZHNGhwdW1kUVNUc3c2UGc4dFZ6c2RQQXJjRElRT3NJQ2U1L3JlTVBhYXJmVDNTRk5rL29vTVpkakEzRlNTcW5xU0NESHIvdTVRdTdkbDVRbnkvY0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDczNDc3CWZpbGU6QWl4IENvZGVfMC4zNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM0LjAKLysvQnlhS0FCRTF0Q3p4eE1ZSXdXOUlJOXlzcFVFSmlreHBRYlU5bW4wL2dzQjFQdFBiMElJSHdSRy8xc0ZRMWptSVUzdkwzTm9oS1BPRUtjY2hsQlE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.34.0/aix-code-0.34.0-x64-setup.exe",
-      "sha256": "63ce3d4c6fe194b1f4761a4275c38f6baa75bbad863eb44f7ff78b86365d097f"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aai8vUFVCNXBaTTdUZC9JR2NYdUNJMnE3RU5JYklZeG14QTRsb0hDaXJaTVh6OHl3ZXdrSm95di95RjJweHdKVWl6TGxuNzVaSFhpWDZYWHBsY09SZFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEyMTU5CWZpbGU6QWl4IENvZGVfMC4zNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM1LjAKZkdmS1FuS3MyQTAzWmtjUFd5dnUyM2VOZGRZZS9WcEwrRmo1K1BBclMxWG5oM2p2TDN2cm1SdGUrMVRqTzNRaUJRbUQwaFBEVFFPZkQ1TFFwYjVQRFE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.35.0/aix-code-0.35.0-x64-setup.exe",
+      "sha256": "11b8504d37f3906d655c6dbd38d2f07ba214cfce2d8478c45f1d8db1c02904e0"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajRzT25hR1pkRXBib2dJa1lvNEZiOHZCWG5DSzZFMGpmVEY5TTN2WkIyd3ErenpzVzc3Tkh3cUZjQnlub3hJTVZadHh4RHB3Vk5qQUlLWXdWei94RlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDczNDc3CWZpbGU6QWl4IENvZGVfMC4zNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjM0LjAKYmtGa0dPcUVxbHJYTEw5WjF3VE5BeUQzNnhmSHpHNVFrVmFxd0hWQXRiaWJRNmpSOGNWZ3lPNUIzK0M3VDJTWjhGakhndGdsM1hURFA5UGRLTTVSRGc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.34.0/aix-code-0.34.0-x64.msi",
-      "sha256": "8b496e650a4b291cc8f5fb3b9de9bdd6c5313432a06dff0dc670be15514b5501"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajJtQ0R3b2VnSU8ybWYvZkhoRm94bUkyWE1zaXF6dE5pYjI4ZUttUnFwQVhabHB4b1BrQXozeWlITzgyWkZOdENyaER2YyttK0c1dStoS0xoWDNCaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEyMTU5CWZpbGU6QWl4IENvZGVfMC4zNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjM1LjAKeHJiL3dSaW1vQVB4MDJQb2RCVStSMkp6clhFTWhDSDRmYWQ5d04xSTRJQjZ2c0pnRWlQY2JQeVEwL2NqbFU0U3dJM0daS0M0MEplSWx6UFV2cTRuQkE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.35.0/aix-code-0.35.0-x64.msi",
+      "sha256": "efd8186b953e2ccd500c3eb6520b3fba3ff12104597fcdcc9dba71fda7ef3d76"
     }
   }
 }
