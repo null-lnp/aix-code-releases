@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.37.0 — 2026-12-01
+
+- The shared agent core supports Aix Code's embedded Windows Browser pane. `browser_use` uses visible text and named elements with per-turn site approval; it is not advertised to the terminal client, subagents, or unattended runs.
+
 ## v2.36.0 — 2026-11-30
 
 - Local Whisper voice typing: `/voice install` downloads and verifies the multilingual base model once (141 MiB). Use `/voice en`, `/voice pt`, `/voice auto` or **F4** to dictate into the editable composer; **F4** stops and **Esc** discards. Audio is kept in memory for at most 90 seconds of capture. No transcription API, translation or automatic sending. Also available in Aix Code 0.34.0.

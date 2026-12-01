@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.36.0",
-  "notes": "- Local Whisper voice typing: `/voice install` downloads and verifies the multilingual base model once (141 MiB). Use `/voice en`, `/voice pt`, `/voice auto` or **F4** to dictate into the editable composer; **F4** stops and **Esc** discards. Audio is kept in memory for at most 90 seconds of capture. No transcription API, translation or automatic sending. Also available in Aix Code 0.34.0.",
-  "pub_date": "2026-11-30T21:06:34.419Z",
-  "tag": "cli-v2.36.0",
+  "version": "2.37.0",
+  "notes": "- The shared agent core supports Aix Code's embedded Windows Browser pane. `browser_use` uses visible text and named elements with per-turn site approval; it is not advertised to the terminal client, subagents, or unattended runs.",
+  "pub_date": "2026-12-01T07:53:05.095Z",
+  "tag": "cli-v2.37.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZPUVo5TUxQS0RSclVlbitUUTE5UTVobTEvQjlmVStIdDUrZC9ydmdHbENxRVh5aElhVzVBWjExT0tLVzIvUEVQbTk0ckNROWNVNy9Bd21oTFlvdHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcyNzk0CWZpbGU6YWl4LTIuMzYuMC13aW5kb3dzLXg4Nl82NC5leGUKVU45NHFCZmluSWRmSlZ6NDV0Unk0TTJPdmN3anlUdkR2WkZwOW52SjBCcENXd1ZoNm82bWlzdEJ0bUtMclZDWHdvN2Q4RHBYczBYRFYrOVZ2TDNNQUE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.36.0/aix-2.36.0-windows-x86_64.exe",
-      "sha256": "ac981dc27712e06532d1d663178bc36f14d4603479b346749d20576f2cfc4ce8"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aaitpL25YV1pTTVptRVliMUVoL3owZU1yTlAxYVhadzlVanRlQzlubmlSVG1OZjg4NFUyaE1MejY3enJpVHk2Y2txTTd2TVFhT2F0R1JCenNZbjRvQ3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTExNTg0CWZpbGU6YWl4LTIuMzcuMC13aW5kb3dzLXg4Nl82NC5leGUKQkFpSXdHSUV5SHp0UEFZMW5USGJ4ZVYyVnpaVmVVUEUrSWp4Vzk5eHhuVTNVcHJVVVgzUDZHRkthaS9kZmlhaldUcUUrR29KVjdJbDA3d0h2SGNUQ1E9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.37.0/aix-2.37.0-windows-x86_64.exe",
+      "sha256": "12e8a2a68288d5ae7c566ee119cbd5f4f836cd66c97433c0ca336eb58f7d2787"
     }
   }
 }
