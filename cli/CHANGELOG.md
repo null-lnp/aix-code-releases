@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.38.0 — 2026-12-10
+
+- `aix login minimax --oauth` signs in to MiniMax Code with a browser device code and selects `MiniMax-M4`. Sessions can pin accounts and refresh tokens without an API key.
+- Add OpenAI `gpt-6.1-terra` with Responses tool calls, ChatGPT Responses Lite routing and Fast support. Both models are available in Aix Code 0.36.0.
+
 ## v2.37.0 — 2026-12-01
 
 - The shared agent core supports Aix Code's embedded Windows Browser pane. `browser_use` uses visible text and named elements with per-turn site approval; it is not advertised to the terminal client, subagents, or unattended runs.
