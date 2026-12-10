@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.36.0 — 2026-12-10
+
+- Sign in with MiniMax Code in Settings → Providers to use `MiniMax-M4` without an API key. The browser device flow and saved accounts are shared with aix CLI.
+- Select `gpt-6.1-terra` on OpenAI. Tool calls use Responses with API keys and Responses Lite with ChatGPT sign-in.
+
 ## v0.35.0 — 2026-12-01
 
 - **Browser** opens websites in a native WebView2 pane beside the chat on Windows. Approve a site and `browser_use` returns visible text and named controls to vision and text-only models. Aix can follow same-origin links, activate named buttons, and fill ordinary fields. It uses the default browser user agent, an isolated profile, and no screenshots. Close the pane, revoke access, or finish the turn to end agent access.
