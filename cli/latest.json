@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.38.0",
-  "notes": "- `aix login minimax --oauth` signs in to MiniMax Code with a browser device code and selects `MiniMax-M4`. Sessions can pin accounts and refresh tokens without an API key.\n- Add OpenAI `gpt-6.1-terra` with Responses tool calls, ChatGPT Responses Lite routing and Fast support. Both models are available in Aix Code 0.36.0.",
-  "pub_date": "2026-12-10T16:24:38.803Z",
-  "tag": "cli-v2.38.0",
+  "version": "2.38.1",
+  "notes": "- Add `gpt-6.3-astra` to `/model` with public Responses and ChatGPT Responses Lite routing, fixed reasoning efforts, and Fast (not Ultrafast). Existing defaults stay unchanged. Also available in Aix Code 0.36.1.",
+  "pub_date": "2026-12-11T19:51:32.709Z",
+  "tag": "cli-v2.38.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajlOSFlsQ29IU1dRdGhDd2dzNWlrdHhwamtBYnZqdVRkdVJ2b3IzbEtuT0cxTm53di9FbW51RU5Rc09wWUxqVmZvTTV0dGN0RE5XZkhoUDBacWlHelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE5ODc4CWZpbGU6YWl4LTIuMzguMC13aW5kb3dzLXg4Nl82NC5leGUKMnhvVTBkekZlUGpSbU9UQjBXRXVXUmhTQkZSaE9jZDNsUHVIdE5TUmswMFVpb25STE85RFVRTkN4QzErVG5hZ1AvZDVpY1BTOVNGUFFTUXVXZXRjQlE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.38.0/aix-2.38.0-windows-x86_64.exe",
-      "sha256": "ecd8411fab3bc6ce902a2f458219e2c68af4b76abf5c0c0ae6b107504c2a087e"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajllcFNZTy9iTlZXMVRSZEhWdzVEeFp3YXRDa0FOUnd1M3lsc091LzFVbnBIMW9ZTUpVMWkvUHg3SGlLZ3VOY1JzTUtmeXZHMU9nNFY1MFJPOFJDUHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE4NjkyCWZpbGU6YWl4LTIuMzguMS13aW5kb3dzLXg4Nl82NC5leGUKZ05Oa0N6eFRJNUpoSEtGWVFudG15eFk0SmVxcnIyOWZ6UWxnM1BJYkw2bHFxdEVBQXVzQ3F6R0dXYU1hbHdaTFhuOXBXWU9LWk1ZLzdzeDVVc0FwRFE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.38.1/aix-2.38.1-windows-x86_64.exe",
+      "sha256": "326a001b3a4298a411a4f37ce167245294500018b306b9f8e69e147ab16eda30"
     }
   }
 }

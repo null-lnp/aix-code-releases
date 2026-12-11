@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.38.1 — 2026-12-11
+
+- Add `gpt-6.3-astra` to `/model` with public Responses and ChatGPT Responses Lite routing, fixed reasoning efforts, and Fast (not Ultrafast). Existing defaults stay unchanged. Also available in Aix Code 0.36.1.
+
 ## v2.38.0 — 2026-12-10
 
 - `aix login minimax --oauth` signs in to MiniMax Code with a browser device code and selects `MiniMax-M4`. Sessions can pin accounts and refresh tokens without an API key.
