@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.36.0",
-  "notes": "- Sign in with MiniMax Code in Settings → Providers to use `MiniMax-M4` without an API key. The browser device flow and saved accounts are shared with aix CLI.\n- Select `gpt-6.1-terra` on OpenAI. Tool calls use Responses with API keys and Responses Lite with ChatGPT sign-in.",
-  "pub_date": "2026-12-10T16:41:40.659Z",
-  "tag": "app-v0.36.0",
+  "version": "0.36.1",
+  "notes": "- Add OpenAI `gpt-6.3-astra` to the shared model picker, including the offline ChatGPT catalog. API keys and ChatGPT sign-in support streaming tool calls and Fast mode. No default model changed.",
+  "pub_date": "2026-12-11T20:06:31.429Z",
+  "tag": "app-v0.36.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanhBSGVmZzlrbE0yMWVXT1BmR0dTOHdJQ2V3OXhLSW9TZGxEb0JKdXgvTGdxWHFVdjk1dHBSSDVOaWlUUHdZL2F5L3lLQjk3eGVXN2RQK0FFd1VsNkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIwOTAwCWZpbGU6QWl4IENvZGVfMC4zNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM2LjAKc21WMmRiZVVNV25zS0J3ZE53OXFFd0E3SXY5VHRjd2FVQXJTcm9mTUZVYlRqblZoMVdBaXFXUmVUYlY4bmJFcUczRlhsUmFSaUJBMExvRHV1VGVxQ0E9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.36.0/aix-code-0.36.0-x64-setup.exe",
-      "sha256": "d9ab3abbe8be1950d82d63b8d674d0cd62b59c36738c744fe5de8b721852eff5"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajVLcklWTXBuczJXd2FKNzROOWlkY2RGczdlVGVOVEZYRXlmZWZNelkrWjlvR1pjOVJDakZkSHFyeXdBSlVTVG1xMzNFK2UyTHI5TEROWS9FR0sxbmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE5NTkxCWZpbGU6QWl4IENvZGVfMC4zNi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM2LjEKdmNMcVAycGNnaU1ZZlM2WThGVGZkaE84UDdscGFrczBnVDdTQXVHVmNLYWdPdmFhVEwwYjdkU05NS2RnMHBYZ1NmSmxjMTM2YnlXMVFOTklLeC8yQ2c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.36.1/aix-code-0.36.1-x64-setup.exe",
+      "sha256": "f14711a6976c5f8b79389c233950f1500c50bacbd008e8cf8b1c6d1148c69614"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanhBSGVmZzlrbE0yMWVXT1BmR0dTOHdJQ2V3OXhLSW9TZGxEb0JKdXgvTGdxWHFVdjk1dHBSSDVOaWlUUHdZL2F5L3lLQjk3eGVXN2RQK0FFd1VsNkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIwOTAwCWZpbGU6QWl4IENvZGVfMC4zNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM2LjAKc21WMmRiZVVNV25zS0J3ZE53OXFFd0E3SXY5VHRjd2FVQXJTcm9mTUZVYlRqblZoMVdBaXFXUmVUYlY4bmJFcUczRlhsUmFSaUJBMExvRHV1VGVxQ0E9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.36.0/aix-code-0.36.0-x64-setup.exe",
-      "sha256": "d9ab3abbe8be1950d82d63b8d674d0cd62b59c36738c744fe5de8b721852eff5"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajVLcklWTXBuczJXd2FKNzROOWlkY2RGczdlVGVOVEZYRXlmZWZNelkrWjlvR1pjOVJDakZkSHFyeXdBSlVTVG1xMzNFK2UyTHI5TEROWS9FR0sxbmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE5NTkxCWZpbGU6QWl4IENvZGVfMC4zNi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM2LjEKdmNMcVAycGNnaU1ZZlM2WThGVGZkaE84UDdscGFrczBnVDdTQXVHVmNLYWdPdmFhVEwwYjdkU05NS2RnMHBYZ1NmSmxjMTM2YnlXMVFOTklLeC8yQ2c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.36.1/aix-code-0.36.1-x64-setup.exe",
+      "sha256": "f14711a6976c5f8b79389c233950f1500c50bacbd008e8cf8b1c6d1148c69614"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajhXa0ZPem1Ya2o2UWc1NVQyb3p3ZWlGTVRDRmNsNmNSUnlEWDVKVHNmcDdsb0JTRFFEYWRtYWZGcWd2NWpFVW1mRG44YmhtL0tBSUg5Mm8vOFlRa3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIwOTAwCWZpbGU6QWl4IENvZGVfMC4zNi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjM2LjAKbmlHMEJ4bkdnU0dLa01yOGpOZHltN1lONXdJY2djVHpWT2hqTUxTVEVuU3E4cEdCeDZsN1luRldGNEx3SXlGN1owYm45bnBRM3B0QmdWSnJBRzBqQ1E9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.36.0/aix-code-0.36.0-x64.msi",
-      "sha256": "7b77739e4f8d536f5bf9c31c9937b51c6cf4af7a56b253d62ecd0482e63c3c61"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanc2eGt4U0pWanllWkdkaXBOWFNkOXFzV3J3ZlEycC9QV0ZscXFPOEJianZPTFlHOFNCQjVGbzRwQ3hIcS9PQjF5Y09NV0FGdUthT0dVcmdPaVQ1MEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE5NTkxCWZpbGU6QWl4IENvZGVfMC4zNi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjM2LjEKdHhDVjQ5MEFUTTVXSlorVnExd2R5b05lUW4yYSs0bTN5RExzRlkvUWVqbzY3OUtzdFdjZHBhTkZoSmJ2dVVaN1BPZDI3UTYvVzh4STRIOUF6VUwwQ2c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.36.1/aix-code-0.36.1-x64.msi",
+      "sha256": "e3f3af0175c9e6d075d09e385043d92a0ffcd1fe1f15e52def730bf63a9a11e3"
     }
   }
 }

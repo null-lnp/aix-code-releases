@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.36.1 — 2026-12-11
+
+- Add OpenAI `gpt-6.3-astra` to the shared model picker, including the offline ChatGPT catalog. API keys and ChatGPT sign-in support streaming tool calls and Fast mode. No default model changed.
+
 ## v0.36.0 — 2026-12-10
 
 - Sign in with MiniMax Code in Settings → Providers to use `MiniMax-M4` without an API key. The browser device flow and saved accounts are shared with aix CLI.
