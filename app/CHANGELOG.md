@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.38.0 — 2026-12-12
+
+- The terminal-style workspace has a compact navigation rail, monospace work log, editable quick actions, recent and pinned chats, and a bottom prompt with a model and permission line.
+- Recognized model families use bundled logo artwork, including GPT models on custom connections. The two-column effort picker replaces the slider and keeps delegation permission separate.
+- Press `Ctrl/⌘+K` to search sessions even with the sidebar collapsed. Use the arrow keys and Enter to open a result, or Esc to clear the search.
+- Conversations have a work log, prompt search, and a shared editor for messages, files and commands. Side tools expand in place, including searchable changes, terminal, plan, browser and preview.
+- Office now uses the 3D view only. The Classic renderer and toggle are gone. If WebGL fails, the roster, activity feed and a retry button remain available.
+- Live swarms open on the team board with task assignments, working/waiting/available counts and filters for blockers, decisions and mail. Ordinary helpers keep their short-lived desk view. The shared core rejects stale or duplicate waits, preserves tasks on mail-only wakes and keeps internal routing markers out of board reports.
+- Settings has theme previews, searchable providers, model filters and ranked usage. Scheduled tasks have an agenda, filters and a two-column editor.
+- **Skills & MCP** manages global skills and server settings shared with the CLI. New servers start disabled. Removal asks for confirmation and preserves unrelated settings.
+- **SSH** opens a separate Aix Code instance for the verified VPS project. Its conversations, search, Office and New Chat stay on that project. Chat history is saved on the VPS with a local recovery cache. No remote Aix install is required.
+- Automatically continue eligible interrupted chats on startup. A missing tool receipt or unresolved approval pauses recovery for review. The preference is in General.
+- Save verified checklist changes before the turn ends and display the final worker plan in Office instead of its last polled snapshot. Blocked or deferred work stays separate.
+
 ## v0.36.1 — 2026-12-11
 
 - Add OpenAI `gpt-6.3-astra` to the shared model picker, including the offline ChatGPT catalog. API keys and ChatGPT sign-in support streaming tool calls and Fast mode. No default model changed.
