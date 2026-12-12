@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.40.0 — 2026-12-12
+
+- `aix ssh [user@]host [folder]` opens an interactive Aix CLI on a VPS using system OpenSSH. Pass `--port` to override the SSH config and `--continue` to resume the last remote session. The remote CLI must already be installed and configured. Native Aix Code chats use a separate noninteractive transport that requires no remote CLI.
+- Aix Code uses the shared SSH transport to load project history from the VPS in an isolated instance. Existing CLI chats are read without replacing their original files. Desktop updates use revision checks to prevent silent overwrites.
+- `aix extensions` lists, adds, enables, disables and removes global skills and MCP servers. These settings are shared with Aix Code. New servers are disabled by default.
+- Both clients reconcile verified steps before final status, including helper checklists. Failed or interrupted work is not promoted to complete. The desktop can checkpoint tool calls before dispatch for startup recovery.
+- Swarm waits reject stale cursors and concurrent waits on one desk. A previously consumed decision can no longer fire the same wait again. `/agents` and Aix Code Office distinguish waiting and available workers from active assignments.
+- A message to a resident worker no longer overwrites its assignment or creates an extra manager post. Board reports omit internal delivery markers without changing the retained tool results.
+
 ## v2.38.1 — 2026-12-11
 
 - Add `gpt-6.3-astra` to `/model` with public Responses and ChatGPT Responses Lite routing, fixed reasoning efforts, and Fast (not Ultrafast). Existing defaults stay unchanged. Also available in Aix Code 0.36.1.

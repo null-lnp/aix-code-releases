@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.38.1",
-  "notes": "- Add `gpt-6.3-astra` to `/model` with public Responses and ChatGPT Responses Lite routing, fixed reasoning efforts, and Fast (not Ultrafast). Existing defaults stay unchanged. Also available in Aix Code 0.36.1.",
-  "pub_date": "2026-12-11T19:51:32.709Z",
-  "tag": "cli-v2.38.1",
+  "version": "2.40.0",
+  "notes": "- `aix ssh [user@]host [folder]` opens an interactive Aix CLI on a VPS using system OpenSSH. Pass `--port` to override the SSH config and `--continue` to resume the last remote session. The remote CLI must already be installed and configured. Native Aix Code chats use a separate noninteractive transport that requires no remote CLI.\n- Aix Code uses the shared SSH transport to load project history from the VPS in an isolated instance. Existing CLI chats are read without replacing their original files. Desktop updates use revision checks to prevent silent overwrites.\n- `aix extensions` lists, adds, enables, disables and removes global skills and MCP servers. These settings are shared with Aix Code. New servers are disabled by default.\n- Both clients reconcile verified steps before final status, including helper checklists. Failed or interrupted work is not promoted to complete. The desktop can checkpoint tool calls before dispatch for startup recovery.\n- Swarm waits reject stale cursors and concurrent waits on one desk. A previously consumed decision can no longer fire the same wait again. `/agents` and Aix Code Office distinguish waiting and available workers from active assignments.\n- A message to a resident worker no longer overwrites its assignment or creates an extra manager post. Board reports omit internal delivery markers without changing the retained tool results.",
+  "pub_date": "2026-12-12T16:25:56.316Z",
+  "tag": "cli-v2.40.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajllcFNZTy9iTlZXMVRSZEhWdzVEeFp3YXRDa0FOUnd1M3lsc091LzFVbnBIMW9ZTUpVMWkvUHg3SGlLZ3VOY1JzTUtmeXZHMU9nNFY1MFJPOFJDUHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE4NjkyCWZpbGU6YWl4LTIuMzguMS13aW5kb3dzLXg4Nl82NC5leGUKZ05Oa0N6eFRJNUpoSEtGWVFudG15eFk0SmVxcnIyOWZ6UWxnM1BJYkw2bHFxdEVBQXVzQ3F6R0dXYU1hbHdaTFhuOXBXWU9LWk1ZLzdzeDVVc0FwRFE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.38.1/aix-2.38.1-windows-x86_64.exe",
-      "sha256": "326a001b3a4298a411a4f37ce167245294500018b306b9f8e69e147ab16eda30"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanhCR1dZa0NROHpaRG9BVlJMbEpEYzZaOVRwWU1JbjJYQmVRd2x5VWY4cHk1Yi9yYWdnT0xiWGpnQnFNYzZCUEJJTXFBK3ViQURzZ0htNngwMUQ3UlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkyNzU2CWZpbGU6YWl4LTIuNDAuMC13aW5kb3dzLXg4Nl82NC5leGUKUjZ4cWg0V3lUWGE5MkxhZ1QwQUpqaEFlOTlpVHNtaklwMlh1MHRhZ0N1YmE4U1pLWXFtSzJBU0ZCWFV4dWcyeDRGb0N6azZlcTJsWm1LQ2UzVGtFQ0E9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.40.0/aix-2.40.0-windows-x86_64.exe",
+      "sha256": "6bcdd114c93970eb85c4101a0547a1884232dc50db411d0355366e2f6abbe3ea"
     }
   }
 }
