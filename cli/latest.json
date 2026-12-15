@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.40.0",
-  "notes": "- `aix ssh [user@]host [folder]` opens an interactive Aix CLI on a VPS using system OpenSSH. Pass `--port` to override the SSH config and `--continue` to resume the last remote session. The remote CLI must already be installed and configured. Native Aix Code chats use a separate noninteractive transport that requires no remote CLI.\n- Aix Code uses the shared SSH transport to load project history from the VPS in an isolated instance. Existing CLI chats are read without replacing their original files. Desktop updates use revision checks to prevent silent overwrites.\n- `aix extensions` lists, adds, enables, disables and removes global skills and MCP servers. These settings are shared with Aix Code. New servers are disabled by default.\n- Both clients reconcile verified steps before final status, including helper checklists. Failed or interrupted work is not promoted to complete. The desktop can checkpoint tool calls before dispatch for startup recovery.\n- Swarm waits reject stale cursors and concurrent waits on one desk. A previously consumed decision can no longer fire the same wait again. `/agents` and Aix Code Office distinguish waiting and available workers from active assignments.\n- A message to a resident worker no longer overwrites its assignment or creates an extra manager post. Board reports omit internal delivery markers without changing the retained tool results.",
-  "pub_date": "2026-12-12T16:25:56.316Z",
-  "tag": "cli-v2.40.0",
+  "version": "2.41.0",
+  "notes": "- `aix login deepseek` and `DEEPSEEK_API_KEY` configure the built-in DeepSeek provider. `/model` includes Flash, V4 Pro and the live account catalog. Preserve provider-specific reasoning across tool calls and support Flash vision and DeepSeek effort levels.\n- Aix Code now supports `/system` before the first message, as the terminal already does.\n- Disable Rust incremental caches by default in source builds to limit disk growth across versions.",
+  "pub_date": "2026-12-15T00:57:20.251Z",
+  "tag": "cli-v2.41.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanhCR1dZa0NROHpaRG9BVlJMbEpEYzZaOVRwWU1JbjJYQmVRd2x5VWY4cHk1Yi9yYWdnT0xiWGpnQnFNYzZCUEJJTXFBK3ViQURzZ0htNngwMUQ3UlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkyNzU2CWZpbGU6YWl4LTIuNDAuMC13aW5kb3dzLXg4Nl82NC5leGUKUjZ4cWg0V3lUWGE5MkxhZ1QwQUpqaEFlOTlpVHNtaklwMlh1MHRhZ0N1YmE4U1pLWXFtSzJBU0ZCWFV4dWcyeDRGb0N6azZlcTJsWm1LQ2UzVGtFQ0E9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.40.0/aix-2.40.0-windows-x86_64.exe",
-      "sha256": "6bcdd114c93970eb85c4101a0547a1884232dc50db411d0355366e2f6abbe3ea"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajNFa2s5dVhnOVNLUDg1S09ad1Q5YTJpcHJMSlVTdG41ZEpjYzczSlV5ekJqZWtaWXpreExWTHdvc2lSbjcvSE9lSXk5dTRnRG9SYkRPYW0rMVZ5TEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk2MjQwCWZpbGU6YWl4LTIuNDEuMC13aW5kb3dzLXg4Nl82NC5leGUKcFFKSHBkNnV5MEtYT0NtU2FtbHBqVzIrRFF5RGJISU9NN0tUbWs4bTdPemtXenU5RlY3b0lNY1dKVUV0MmhqM2V0Uks0QndLZ1lkZjAyQmpBYWtEQkE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.41.0/aix-2.41.0-windows-x86_64.exe",
+      "sha256": "dcc45b9e9b6cee5ea4d0cf51d237eeddec1db8fe0752e8c05cbfc21731495513"
     }
   }
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.41.0 — 2026-12-14
+
+- `aix login deepseek` and `DEEPSEEK_API_KEY` configure the built-in DeepSeek provider. `/model` includes Flash, V4 Pro and the live account catalog. Preserve provider-specific reasoning across tool calls and support Flash vision and DeepSeek effort levels.
+- Aix Code now supports `/system` before the first message, as the terminal already does.
+- Disable Rust incremental caches by default in source builds to limit disk growth across versions.
+
 ## v2.40.0 — 2026-12-12
 
 - `aix ssh [user@]host [folder]` opens an interactive Aix CLI on a VPS using system OpenSSH. Pass `--port` to override the SSH config and `--continue` to resume the last remote session. The remote CLI must already be installed and configured. Native Aix Code chats use a separate noninteractive transport that requires no remote CLI.
