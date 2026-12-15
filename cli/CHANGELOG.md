@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.41.4 — 2026-12-15
+
+- `/model` and `/providers` discover providers added after the terminal opened, including those saved by Aix Code. A new `provider/model` selection now switches providers rather than sending the entire name to the previous provider.
+
 ## v2.41.3 — 2026-12-15
 
 - Fix multi-step tool use on loopback DeepSeek V4.1 Flash 1214 endpoints in both Aix clients. Replay reasoning only on its originating route and account, honor native effort levels and use the release's sampling defaults.
