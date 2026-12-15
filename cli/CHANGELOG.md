@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.42.0 — 2026-12-15
+
+- Wait for enabled MCP servers before the first model request in new and resumed local chats. Cache the tool catalog, load all pages, refresh on tool-list changes, and recover from disconnects without repeating calls.
+- Handle interleaved chat deltas, placeholder reasoning, typed content, alternate catalog formats and parallel tool-call fragments from OpenAI-compatible providers. Added optional provider and model compatibility settings.
+- Run independent native reads concurrently, search up to 16 patterns per pass and return compact counts, paths or selected web lines. Limit inherited-pipe delays after command exit to a shared 150 ms grace period.
+
 ## v2.41.4 — 2026-12-15
 
 - `/model` and `/providers` discover providers added after the terminal opened, including those saved by Aix Code. A new `provider/model` selection now switches providers rather than sending the entire name to the previous provider.

@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.41.4",
-  "notes": "- `/model` and `/providers` discover providers added after the terminal opened, including those saved by Aix Code. A new `provider/model` selection now switches providers rather than sending the entire name to the previous provider.",
-  "pub_date": "2026-12-15T13:04:05.162Z",
-  "tag": "cli-v2.41.4",
+  "version": "2.42.0",
+  "notes": "- Wait for enabled MCP servers before the first model request in new and resumed local chats. Cache the tool catalog, load all pages, refresh on tool-list changes, and recover from disconnects without repeating calls.\n- Handle interleaved chat deltas, placeholder reasoning, typed content, alternate catalog formats and parallel tool-call fragments from OpenAI-compatible providers. Added optional provider and model compatibility settings.\n- Run independent native reads concurrently, search up to 16 patterns per pass and return compact counts, paths or selected web lines. Limit inherited-pipe delays after command exit to a shared 150 ms grace period.",
+  "pub_date": "2026-12-15T13:49:45.188Z",
+  "tag": "cli-v2.42.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajRMUTB2THl1WE1VdUgrdDdJKzdGTSt2S2wrOENDalhYNjdwZldOaXRudi9jc2RrUmhMbTVOU3RSQ2p3dE9SR3haVVRpTmxTbGZyU0tsTlBDTEs3bXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM5ODQ1CWZpbGU6YWl4LTIuNDEuNC13aW5kb3dzLXg4Nl82NC5leGUKWnl6bHY5SHNpakdpdmFlcStUZlRkZGZZWmRkQStOQVBtNk1vYkcwRW1RYnpCNkdhU0JBaDQ1aWI3aFNpbkFHQnZGQU5xbDBhZGl2UW5XTHJKc0M5Qmc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.41.4/aix-2.41.4-windows-x86_64.exe",
-      "sha256": "607f8ee81bf406dc4593a65eafebaf1f3801c77098795d92ef1742d296c03a09"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajR4di9wVTJta0pmd1BxeVdlblZqVnA3TllyRUxkNXFBdW1ieFU4ZE84VEFmdlpmVklyY0JFN3NoMkdHZDh4QjM3aGdRUURJYTRRalpDQ3FMY1hGc0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyNTg1CWZpbGU6YWl4LTIuNDIuMC13aW5kb3dzLXg4Nl82NC5leGUKNHhhNkNSaTYrM20rVkdzRWE0YzJPZzk5cmFuVW5aM1YwNHJmQlI5V0Rmdi9FemYrajk3NHpTS29raUJXdE16RTk2YWFINm1EV1A4TnA0dEUzSnpMQ3c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.42.0/aix-2.42.0-windows-x86_64.exe",
+      "sha256": "1772c31feb117c2227245a42f26e5c531a15cf853f49a77de421ef9c61a06680"
     }
   }
 }
