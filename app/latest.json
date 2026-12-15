@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.39.4",
-  "notes": "- Fix “unknown provider” when selecting a newly added custom endpoint in an existing chat. Model and account selection now pick up new provider entries without restarting Aix or resetting chat settings.",
-  "pub_date": "2026-12-15T13:04:24.949Z",
-  "tag": "app-v0.39.4",
+  "version": "0.40.0",
+  "notes": "- New and resumed local chats wait for enabled MCP servers before requesting the first reply. Discovery follows paginated tool lists and reads streaming results without waiting for the connection to close. Large catalogs remain searchable from the first request.\n- Keep interleaved model responses in one answer. OpenAI-compatible endpoints can return typed content, alternative reasoning fields, streamed calls or a single JSON reply. Ignore empty thinking placeholders without removing punctuation from the answer.\n- Run independent native reads concurrently, search up to 16 patterns in one pass and request compact web outlines or selected lines. Both output pipes now share a 150 ms post-exit grace period.",
+  "pub_date": "2026-12-15T13:50:07.287Z",
+  "tag": "app-v0.40.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZzV2xObDFYYTBxM0lRK3NhdlNqYlhCK1NESlJTSUJDRGhjZjMxdWdTV1dtZ3NsSmpYSkxCMjd3NVRvSDZ0U29xcWR1N2t5WkRObmRodzRYaDcza1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM5ODI2CWZpbGU6QWl4IENvZGVfMC4zOS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM5LjQKTkdOanVwVzI4RUwyWjBsME9FclNRWFpEUkh6L3NKV2RvbjQwb2pSY2Z0dDY0VExQRGo3bFRDeG9BNjQ0T1JQb1NQUG54Tmd3K0IxUGxPKzVuUElkRFE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.4/aix-code-0.39.4-x64-setup.exe",
-      "sha256": "3cd8a0c971b7531e668c33d755d6213c1a50f0f0a75cc34eb168cf85ff5a60fc"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajRQUVNsV29FVkl0VzFieVI3SlJkZVA5dVczaTBDSFlTNlVidjZ6Ri84eWM0bXpEZEFnNDBRSzlVUG0zSzBJRXJDMC84Znh2bTU0a2NGZzduOEk0U2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyNTU0CWZpbGU6QWl4IENvZGVfMC40MC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQwLjAKb2Y5M0gvcjhsSUwxc3Q5Mm9kamZCTHJrMjBXczM1VWJ3V1BmVnhLams5bDJjbVFXUWRCUWliTkZhMXlNMUtMYXJPNEZ4WVYvbCtLNGxraTYvekxXQVE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.40.0/aix-code-0.40.0-x64-setup.exe",
+      "sha256": "cb976ce61d7320a3e2f52ccc3ef0eec81d9a93ae36d6548c03c1b6ba02ba2fee"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZzV2xObDFYYTBxM0lRK3NhdlNqYlhCK1NESlJTSUJDRGhjZjMxdWdTV1dtZ3NsSmpYSkxCMjd3NVRvSDZ0U29xcWR1N2t5WkRObmRodzRYaDcza1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM5ODI2CWZpbGU6QWl4IENvZGVfMC4zOS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM5LjQKTkdOanVwVzI4RUwyWjBsME9FclNRWFpEUkh6L3NKV2RvbjQwb2pSY2Z0dDY0VExQRGo3bFRDeG9BNjQ0T1JQb1NQUG54Tmd3K0IxUGxPKzVuUElkRFE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.4/aix-code-0.39.4-x64-setup.exe",
-      "sha256": "3cd8a0c971b7531e668c33d755d6213c1a50f0f0a75cc34eb168cf85ff5a60fc"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajRQUVNsV29FVkl0VzFieVI3SlJkZVA5dVczaTBDSFlTNlVidjZ6Ri84eWM0bXpEZEFnNDBRSzlVUG0zSzBJRXJDMC84Znh2bTU0a2NGZzduOEk0U2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyNTU0CWZpbGU6QWl4IENvZGVfMC40MC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQwLjAKb2Y5M0gvcjhsSUwxc3Q5Mm9kamZCTHJrMjBXczM1VWJ3V1BmVnhLams5bDJjbVFXUWRCUWliTkZhMXlNMUtMYXJPNEZ4WVYvbCtLNGxraTYvekxXQVE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.40.0/aix-code-0.40.0-x64-setup.exe",
+      "sha256": "cb976ce61d7320a3e2f52ccc3ef0eec81d9a93ae36d6548c03c1b6ba02ba2fee"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanpYcmFyQnlhenNNeTE3Ym43VlRNaUR2WHFYckJMTktCbEFDZFJ6UWsrdUV0NktReXpwREN1WXg1Um1ib29YQmk1b2FwdmpzOHZqckh4ZHJOOEhvMlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM5ODI2CWZpbGU6QWl4IENvZGVfMC4zOS40X3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjM5LjQKK2ZKb3MweVBLVUlUeVZyam4xckkxY3VXL0xqTUFDZU1TU0ZrWEowbVJwVkZyUHU0V3pVUDJqQ2YvMEdHYVdvL0FZMEFJRFpWVHluNk1sWmFyZHNVRHc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.4/aix-code-0.39.4-x64.msi",
-      "sha256": "6562be37c447bcc6d5df9f956da6e7b37b85e91ed73e460a70e8096f1ce2f2b9"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanlab3NjTUhOUzhzMlZwL1ZKM2RWOHNiSmNpNjlhVTlwNmxwOU5tdStsMmYwYW9wZU5qR05oZEdzQzdBdmtHZTFHWGR2ZmZLVkdScXZ5UlJ0a2xXaGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyNTU0CWZpbGU6QWl4IENvZGVfMC40MC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQwLjAKRW5NYmJqQlVORWtFUjRqakYrM200dUR0RmlPbmxuWC9QL0pkRTd4M2xORkFKa1dGT3Y0dTFNTS9OWHI2c1gvRUE5OEdncVppdmcrVXVqMklqM29nQUE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.40.0/aix-code-0.40.0-x64.msi",
+      "sha256": "b615d03bb77db80211f774bd58b4187b7fc1991eaad5c99e9d5905a8c478d117"
     }
   }
 }

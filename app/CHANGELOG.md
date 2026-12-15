@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.40.0 — 2026-12-15
+
+- New and resumed local chats wait for enabled MCP servers before requesting the first reply. Discovery follows paginated tool lists and reads streaming results without waiting for the connection to close. Large catalogs remain searchable from the first request.
+- Keep interleaved model responses in one answer. OpenAI-compatible endpoints can return typed content, alternative reasoning fields, streamed calls or a single JSON reply. Ignore empty thinking placeholders without removing punctuation from the answer.
+- Run independent native reads concurrently, search up to 16 patterns in one pass and request compact web outlines or selected lines. Both output pipes now share a 150 ms post-exit grace period.
+
 ## v0.39.4 — 2026-12-15
 
 - Fix “unknown provider” when selecting a newly added custom endpoint in an existing chat. Model and account selection now pick up new provider entries without restarting Aix or resetting chat settings.
