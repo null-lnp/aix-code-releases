@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.40.0",
-  "notes": "- New and resumed local chats wait for enabled MCP servers before requesting the first reply. Discovery follows paginated tool lists and reads streaming results without waiting for the connection to close. Large catalogs remain searchable from the first request.\n- Keep interleaved model responses in one answer. OpenAI-compatible endpoints can return typed content, alternative reasoning fields, streamed calls or a single JSON reply. Ignore empty thinking placeholders without removing punctuation from the answer.\n- Run independent native reads concurrently, search up to 16 patterns in one pass and request compact web outlines or selected lines. Both output pipes now share a 150 ms post-exit grace period.",
-  "pub_date": "2026-12-15T13:50:07.287Z",
-  "tag": "app-v0.40.0",
+  "version": "0.41.0",
+  "notes": "- Local Windows tool calls and `!cmd` run common builtins inside Aix Code and launch executables directly. The shared CLI runner uses Node for `npm` and `npx` when their JavaScript entry points are available.\n- Chain commands, pipe output, merge stderr with `2>&1` and use `cd` within a single command. Unsupported syntax returns an error instead of falling back to PowerShell. The interactive Terminal pane now starts `cmd.exe /d` on Windows. Unix and SSH commands are unchanged.",
+  "pub_date": "2026-12-15T14:54:48.792Z",
+  "tag": "app-v0.41.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajRQUVNsV29FVkl0VzFieVI3SlJkZVA5dVczaTBDSFlTNlVidjZ6Ri84eWM0bXpEZEFnNDBRSzlVUG0zSzBJRXJDMC84Znh2bTU0a2NGZzduOEk0U2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyNTU0CWZpbGU6QWl4IENvZGVfMC40MC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQwLjAKb2Y5M0gvcjhsSUwxc3Q5Mm9kamZCTHJrMjBXczM1VWJ3V1BmVnhLams5bDJjbVFXUWRCUWliTkZhMXlNMUtMYXJPNEZ4WVYvbCtLNGxraTYvekxXQVE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.40.0/aix-code-0.40.0-x64-setup.exe",
-      "sha256": "cb976ce61d7320a3e2f52ccc3ef0eec81d9a93ae36d6548c03c1b6ba02ba2fee"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanducHF2cmdReHpxanVVRjBySFRQZEhJajV3NVI5dVlxeTNVbXJGQVFLeHlJWEpJSnQrd01ETUtVVFJMaWFFVXFHdWphQmVLRSsxcnh3bEw4V05DTVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ2MzgxCWZpbGU6QWl4IENvZGVfMC40MS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQxLjAKc1owNzdnZ2FFZmlEdmV0cEs5WGVzZ1hVc1k2MkxvODJZQWdkeUdtNjBFcFpJRVJRYnNmSW5zS3pzMGc2SFA2RG4vKzV1M1praHFSdEx1a2tpUEp5Q3c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.41.0/aix-code-0.41.0-x64-setup.exe",
+      "sha256": "0587c5f5b85d796288ba901b364ec212dccf6347d3eb13831bfe3075f439fe65"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajRQUVNsV29FVkl0VzFieVI3SlJkZVA5dVczaTBDSFlTNlVidjZ6Ri84eWM0bXpEZEFnNDBRSzlVUG0zSzBJRXJDMC84Znh2bTU0a2NGZzduOEk0U2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyNTU0CWZpbGU6QWl4IENvZGVfMC40MC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQwLjAKb2Y5M0gvcjhsSUwxc3Q5Mm9kamZCTHJrMjBXczM1VWJ3V1BmVnhLams5bDJjbVFXUWRCUWliTkZhMXlNMUtMYXJPNEZ4WVYvbCtLNGxraTYvekxXQVE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.40.0/aix-code-0.40.0-x64-setup.exe",
-      "sha256": "cb976ce61d7320a3e2f52ccc3ef0eec81d9a93ae36d6548c03c1b6ba02ba2fee"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanducHF2cmdReHpxanVVRjBySFRQZEhJajV3NVI5dVlxeTNVbXJGQVFLeHlJWEpJSnQrd01ETUtVVFJMaWFFVXFHdWphQmVLRSsxcnh3bEw4V05DTVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ2MzgxCWZpbGU6QWl4IENvZGVfMC40MS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQxLjAKc1owNzdnZ2FFZmlEdmV0cEs5WGVzZ1hVc1k2MkxvODJZQWdkeUdtNjBFcFpJRVJRYnNmSW5zS3pzMGc2SFA2RG4vKzV1M1praHFSdEx1a2tpUEp5Q3c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.41.0/aix-code-0.41.0-x64-setup.exe",
+      "sha256": "0587c5f5b85d796288ba901b364ec212dccf6347d3eb13831bfe3075f439fe65"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanlab3NjTUhOUzhzMlZwL1ZKM2RWOHNiSmNpNjlhVTlwNmxwOU5tdStsMmYwYW9wZU5qR05oZEdzQzdBdmtHZTFHWGR2ZmZLVkdScXZ5UlJ0a2xXaGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyNTU0CWZpbGU6QWl4IENvZGVfMC40MC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQwLjAKRW5NYmJqQlVORWtFUjRqakYrM200dUR0RmlPbmxuWC9QL0pkRTd4M2xORkFKa1dGT3Y0dTFNTS9OWHI2c1gvRUE5OEdncVppdmcrVXVqMklqM29nQUE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.40.0/aix-code-0.40.0-x64.msi",
-      "sha256": "b615d03bb77db80211f774bd58b4187b7fc1991eaad5c99e9d5905a8c478d117"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajJJK013QUxwQXFnakpBdFFUTUpwUkduVWYrZmY3YllYQUNBN1hOTzlHMVVoSE9DNVgrRVdXUC9wZXZEMENTby9MdllYN0pxaVE5WWZGc21JbFNYZ2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ2MzgxCWZpbGU6QWl4IENvZGVfMC40MS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQxLjAKblZyS1lEbmxTS01tME13OWxLWU9QM2NVdkgvTkhhOVQzeC80R1lkZHd6TXNheFlXVEpDZVRqK1dxdGNSY1I0ZVlHU1R3bmRlMDRJcHJoMzByRThFREE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.41.0/aix-code-0.41.0-x64.msi",
+      "sha256": "3663923e7af67c8a08a751d3c21ca06943d81b2f8adc327a4fdac3ddab0d220b"
     }
   }
 }

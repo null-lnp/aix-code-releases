@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.41.0 — 2026-12-15
+
+- Local Windows tool calls and `!cmd` run common builtins inside Aix Code and launch executables directly. The shared CLI runner uses Node for `npm` and `npx` when their JavaScript entry points are available.
+- Chain commands, pipe output, merge stderr with `2>&1` and use `cd` within a single command. Unsupported syntax returns an error instead of falling back to PowerShell. The interactive Terminal pane now starts `cmd.exe /d` on Windows. Unix and SSH commands are unchanged.
+
 ## v0.40.0 — 2026-12-15
 
 - New and resumed local chats wait for enabled MCP servers before requesting the first reply. Discovery follows paginated tool lists and reads streaming results without waiting for the connection to close. Large catalogs remain searchable from the first request.
