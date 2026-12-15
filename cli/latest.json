@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.42.0",
-  "notes": "- Wait for enabled MCP servers before the first model request in new and resumed local chats. Cache the tool catalog, load all pages, refresh on tool-list changes, and recover from disconnects without repeating calls.\n- Handle interleaved chat deltas, placeholder reasoning, typed content, alternate catalog formats and parallel tool-call fragments from OpenAI-compatible providers. Added optional provider and model compatibility settings.\n- Run independent native reads concurrently, search up to 16 patterns per pass and return compact counts, paths or selected web lines. Limit inherited-pipe delays after command exit to a shared 150 ms grace period.",
-  "pub_date": "2026-12-15T13:49:45.188Z",
-  "tag": "cli-v2.42.0",
+  "version": "2.43.0",
+  "notes": "- Run common Windows commands such as `ls`, `rg` and `head` inside Aix. Launch executables directly and use Node for `npm` and `npx` when their JavaScript entry points are available.\n- Local `exec_command` and `!cmd` support quoted arguments, command chains, pipes, `2>&1` and command-scoped `cd`. Unsupported syntax returns an error instead of falling back to PowerShell. Unix and SSH commands are unchanged.",
+  "pub_date": "2026-12-15T14:54:21.836Z",
+  "tag": "cli-v2.43.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajR4di9wVTJta0pmd1BxeVdlblZqVnA3TllyRUxkNXFBdW1ieFU4ZE84VEFmdlpmVklyY0JFN3NoMkdHZDh4QjM3aGdRUURJYTRRalpDQ3FMY1hGc0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyNTg1CWZpbGU6YWl4LTIuNDIuMC13aW5kb3dzLXg4Nl82NC5leGUKNHhhNkNSaTYrM20rVkdzRWE0YzJPZzk5cmFuVW5aM1YwNHJmQlI5V0Rmdi9FemYrajk3NHpTS29raUJXdE16RTk2YWFINm1EV1A4TnA0dEUzSnpMQ3c9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.42.0/aix-2.42.0-windows-x86_64.exe",
-      "sha256": "1772c31feb117c2227245a42f26e5c531a15cf853f49a77de421ef9c61a06680"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajR4czV2NkhEZGNzQUo3dUVqVUJVUVVFZzIzYVk0ZUtPWDZhcWpra1d2ZzVKNkU1SGNoRy84clFvSTNyUlVPcjFRdkRrQ0lLMEtyWmFOb0FJVmxWelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ2NDYxCWZpbGU6YWl4LTIuNDMuMC13aW5kb3dzLXg4Nl82NC5leGUKSWtUMTR0V0RSNTg3Y1AxbTk1ZDdleDdkaHIxU1R3TlZER3l6N1h2d1JQcHFzeElsd2RZbnNuVzNCQzdNZGEvU244M2QxUlVKNnBJT3RPbWVtRFJEQWc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.43.0/aix-2.43.0-windows-x86_64.exe",
+      "sha256": "021924127be4411eba97426af18f28463f50f510aea1bb6447f401d2f317059d"
     }
   }
 }

@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.43.0 — 2026-12-15
+
+- Run common Windows commands such as `ls`, `rg` and `head` inside Aix. Launch executables directly and use Node for `npm` and `npx` when their JavaScript entry points are available.
+- Local `exec_command` and `!cmd` support quoted arguments, command chains, pipes, `2>&1` and command-scoped `cd`. Unsupported syntax returns an error instead of falling back to PowerShell. Unix and SSH commands are unchanged.
+
 ## v2.42.0 — 2026-12-15
 
 - Wait for enabled MCP servers before the first model request in new and resumed local chats. Cache the tool catalog, load all pages, refresh on tool-list changes, and recover from disconnects without repeating calls.
