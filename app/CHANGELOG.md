@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.39.1 — 2026-12-14
+
+- The DeepSeek picker shows V4.1 Flash 1214 and V4 Pro 0813 alongside their actual API IDs. Search by release number or model ID. Existing favorites and saved chats keep their IDs.
+
 ## v0.39.0 — 2026-12-14
 
 - Reopening a long chat no longer appends old messages, answered questions or approvals to the latest page. Pending requests and newly arriving messages are retained.
