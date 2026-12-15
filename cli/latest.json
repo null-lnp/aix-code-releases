@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.41.2",
-  "notes": "- GPT-6.3 Astra now requests Ultrafast on eligible OpenAI API and ChatGPT routes instead of falling back to Fast by default. This also applies to subagents and Aix Code. Live tier restrictions and refusal cooldowns still apply.",
-  "pub_date": "2026-12-15T03:20:17.042Z",
-  "tag": "cli-v2.41.2",
+  "version": "2.41.3",
+  "notes": "- Fix multi-step tool use on loopback DeepSeek V4.1 Flash 1214 endpoints in both Aix clients. Replay reasoning only on its originating route and account, honor native effort levels and use the release's sampling defaults.\n- Reduce repeated tool output in requests without rewriting saved results. Tool-heavy histories can compact earlier while retaining the full model window and respecting user settings.",
+  "pub_date": "2026-12-15T12:15:01.192Z",
+  "tag": "cli-v2.41.3",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZuQXFwWktFeUlJYy8xMlhUK3pwY3dZR2ZHdWtjLytDbmJvbHR2WE8vWldhUWM0SHRoZnQ0TkhZOWNCT3M0bmQ5cUVqRWNLODhJdkFyTXc5NkM0N2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA0ODE2CWZpbGU6YWl4LTIuNDEuMi13aW5kb3dzLXg4Nl82NC5leGUKVTlsSlNvUVh1Y08zbzU5M09BM1lTNHlaN0dGTEZncXhjWElxVnZkdXcvT25BVHc0RmlQTWQ2d2hLYlRvMDRhNWM5bGxWZkczVGxNVThETDJqZE5HQ0E9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.41.2/aix-2.41.2-windows-x86_64.exe",
-      "sha256": "e68ba869f1f4438643dc26b796e015abdf53616a0aaaaed6869089d41fdb34e5"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aandtelpJeU5IQkhENTV4K1U4dDdWWUIrRlAyTlprdVI3ZVJMaFhRZ3JpTGZxdGFtTUNDQitTRmswWC84T2NwcEwvSmErZ1lZNGV6SGh4QTV1TWhRc1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM2OTAxCWZpbGU6YWl4LTIuNDEuMy13aW5kb3dzLXg4Nl82NC5leGUKd1NXN255Rm42RVNjRld0LzJVSy9kejUwRURRaEJ1eXpoV0w1SGFpcHBFL3lGRzZDQVRJVG02NFRPL2ZlV2Y5Qy9Remh1NjdkWXUvUGZycC9SQ2YzQlE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.41.3/aix-2.41.3-windows-x86_64.exe",
+      "sha256": "9f823e11c8106fbf7dc78de0b461ee42f286384f09c9715b6c96cc4ac6ea94a3"
     }
   }
 }
