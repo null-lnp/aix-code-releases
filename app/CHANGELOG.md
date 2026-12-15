@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.39.4 — 2026-12-15
+
+- Fix “unknown provider” when selecting a newly added custom endpoint in an existing chat. Model and account selection now pick up new provider entries without restarting Aix or resetting chat settings.
+
 ## v0.39.3 — 2026-12-15
 
 - Fix tool-call continuity for local DeepSeek V4.1 Flash 1214. Reasoning is replayed only on the original route and account. The text-only model reports its native effort levels and uses the release's sampling defaults.
