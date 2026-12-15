@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.38.0",
-  "notes": "- The terminal-style workspace has a compact navigation rail, monospace work log, editable quick actions, recent and pinned chats, and a bottom prompt with a model and permission line.\n- Recognized model families use bundled logo artwork, including GPT models on custom connections. The two-column effort picker replaces the slider and keeps delegation permission separate.\n- Press `Ctrl/⌘+K` to search sessions even with the sidebar collapsed. Use the arrow keys and Enter to open a result, or Esc to clear the search.\n- Conversations have a work log, prompt search, and a shared editor for messages, files and commands. Side tools expand in place, including searchable changes, terminal, plan, browser and preview.\n- Office now uses the 3D view only. The Classic renderer and toggle are gone. If WebGL fails, the roster, activity feed and a retry button remain available.\n- Live swarms open on the team board with task assignments, working/waiting/available counts and filters for blockers, decisions and mail. Ordinary helpers keep their short-lived desk view. The shared core rejects stale or duplicate waits, preserves tasks on mail-only wakes and keeps internal routing markers out of board reports.\n- Settings has theme previews, searchable providers, model filters and ranked usage. Scheduled tasks have an agenda, filters and a two-column editor.\n- **Skills & MCP** manages global skills and server settings shared with the CLI. New servers start disabled. Removal asks for confirmation and preserves unrelated settings.\n- **SSH** opens a separate Aix Code instance for the verified VPS project. Its conversations, search, Office and New Chat stay on that project. Chat history is saved on the VPS with a local recovery cache. No remote Aix install is required.\n- Automatically continue eligible interrupted chats on startup. A missing tool receipt or unresolved approval pauses recovery for review. The preference is in General.\n- Save verified checklist changes before the turn ends and display the final worker plan in Office instead of its last polled snapshot. Blocked or deferred work stays separate.",
-  "pub_date": "2026-12-12T16:26:25.214Z",
-  "tag": "app-v0.38.0",
+  "version": "0.39.0",
+  "notes": "- Reopening a long chat no longer appends old messages, answered questions or approvals to the latest page. Pending requests and newly arriving messages are retained.\n- Run `/system` on New Chat to edit a multiline prompt before sending anything. `/system <text>` sets it directly; `/system clear` uses the built-in prompt for that chat without changing project settings.\n- Connect DeepSeek with an API key. The picker includes Flash, V4 Pro and models returned by your account. Supports Flash images, thinking controls and tool-call continuation.\n- Disable Rust incremental caches by default in source builds to limit disk growth across versions.",
+  "pub_date": "2026-12-15T00:57:46.724Z",
+  "tag": "app-v0.39.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanpML3JaVGRKdWJIaFZhaXpUaEZkZHlSTjJHZHlzRElkL0dSdStESHBtY3ZhTFNiZVFmd2hBbVNlTmtoaWlHNk9xMHE3TTRVamRWUXhtSVhUYlN0THdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkyNjY1CWZpbGU6QWl4IENvZGVfMC4zOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM4LjAKcCtNM3JTZHl2c3JQOE9rWGc4UDBnRElDbVNhL0ZwRXdhTmE3KzdOQmtHTW12TVZ1bVNQSzAxaUdtYy9MUE9TZ0I1a1R0Nk1RUXNWSEhMZWxlOFhsQXc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.38.0/aix-code-0.38.0-x64-setup.exe",
-      "sha256": "c5bb0a0274f4b282ecb27c10dc74ee8b08e028f896c8486dfebd2404fd902865"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajJIbFVkU3VtNEEzR3RJaXNESkp3cnpHQWhCQnh6R1Ara2xYK09lQ21UTUUybit2WGxaYnhsbzBLT1dMWFh0VWVQYm9mMXppUDZRSkd6WXZLSUkzV0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk1NjM4CWZpbGU6QWl4IENvZGVfMC4zOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM5LjAKc0MzTDBXcUxBV2xGYXNxVE00NWhFWkRXN014bFZBWFBlbmxKYWNJNzNuS3VyRHZVMVlleUZRTExNMHlXQ3pWRnFzNm03QzZSZU15Rnl2bzlTUk9YQ1E9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.0/aix-code-0.39.0-x64-setup.exe",
+      "sha256": "750b98522fe1c07926b92f4e8cf953a76920919893ceb122c576516653cc9fbe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanpML3JaVGRKdWJIaFZhaXpUaEZkZHlSTjJHZHlzRElkL0dSdStESHBtY3ZhTFNiZVFmd2hBbVNlTmtoaWlHNk9xMHE3TTRVamRWUXhtSVhUYlN0THdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkyNjY1CWZpbGU6QWl4IENvZGVfMC4zOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM4LjAKcCtNM3JTZHl2c3JQOE9rWGc4UDBnRElDbVNhL0ZwRXdhTmE3KzdOQmtHTW12TVZ1bVNQSzAxaUdtYy9MUE9TZ0I1a1R0Nk1RUXNWSEhMZWxlOFhsQXc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.38.0/aix-code-0.38.0-x64-setup.exe",
-      "sha256": "c5bb0a0274f4b282ecb27c10dc74ee8b08e028f896c8486dfebd2404fd902865"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajJIbFVkU3VtNEEzR3RJaXNESkp3cnpHQWhCQnh6R1Ara2xYK09lQ21UTUUybit2WGxaYnhsbzBLT1dMWFh0VWVQYm9mMXppUDZRSkd6WXZLSUkzV0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk1NjM4CWZpbGU6QWl4IENvZGVfMC4zOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM5LjAKc0MzTDBXcUxBV2xGYXNxVE00NWhFWkRXN014bFZBWFBlbmxKYWNJNzNuS3VyRHZVMVlleUZRTExNMHlXQ3pWRnFzNm03QzZSZU15Rnl2bzlTUk9YQ1E9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.0/aix-code-0.39.0-x64-setup.exe",
+      "sha256": "750b98522fe1c07926b92f4e8cf953a76920919893ceb122c576516653cc9fbe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajk3aTVlZUhPNFU4WjdOaHQrNkpCVmVtUU16NFBZQlA1WTBJVGhGSFpaTk1JUW9vSXVzWEtkcllsRWhyaTZYaDNJWmtyazZXWkx0ZnR4SXZlSVhRL2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkyNjY1CWZpbGU6QWl4IENvZGVfMC4zOC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjM4LjAKVzd0OFJrNTY1YzYrYmErRmhSK3Z3RjBFTjMrd0JkRHJDeXNUajJwWlR2WlU2bkE2UGxzZnRBWGpQTE80SDF3NTA4M1BjVEd0UVZvZGFGd0RMbGRSQUE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.38.0/aix-code-0.38.0-x64.msi",
-      "sha256": "6c58ceb7d9fa0b352a797b5876a39b10bf317b22bb2e8cbd8a6fd57e3a5ac88e"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanpwZ1h2ejFlQy9vOERwVmFMNHgrNlgxNDl5RjBON3F5OGRSbkl6RUJhTUYvY08yS2VZbTdQSGp5K0NWTkVTWkVRT292SlRwWDI0TGpQTmcwYjFiNlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk1NjM4CWZpbGU6QWl4IENvZGVfMC4zOS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjM5LjAKcms5NXFoMG1CYmFxQkt1ZXpYY0JwVENRUE9iem1XekJUa2IvaDhuSGJKOW1aRXRKaFJIUENpanVvVEZvWThodUpGT2FuWEs5empRQ3hkdjdObXNKQmc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.0/aix-code-0.39.0-x64.msi",
+      "sha256": "96678d2e223548e5774f5e43de6b0446c74261bb1e57a7471f2b9791e90fc75d"
     }
   }
 }

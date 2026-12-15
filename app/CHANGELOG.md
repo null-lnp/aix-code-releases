@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.39.0 — 2026-12-14
+
+- Reopening a long chat no longer appends old messages, answered questions or approvals to the latest page. Pending requests and newly arriving messages are retained.
+- Run `/system` on New Chat to edit a multiline prompt before sending anything. `/system <text>` sets it directly; `/system clear` uses the built-in prompt for that chat without changing project settings.
+- Connect DeepSeek with an API key. The picker includes Flash, V4 Pro and models returned by your account. Supports Flash images, thinking controls and tool-call continuation.
+- Disable Rust incremental caches by default in source builds to limit disk growth across versions.
+
 ## v0.38.0 — 2026-12-12
 
 - The terminal-style workspace has a compact navigation rail, monospace work log, editable quick actions, recent and pinned chats, and a bottom prompt with a model and permission line.
