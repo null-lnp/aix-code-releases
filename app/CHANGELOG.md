@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.39.3 — 2026-12-15
+
+- Fix tool-call continuity for local DeepSeek V4.1 Flash 1214. Reasoning is replayed only on the original route and account. The text-only model reports its native effort levels and uses the release's sampling defaults.
+- Send shorter tool-result excerpts and compact tool-heavy conversations earlier without reducing the model's context window or rewriting saved results. Existing custom provider settings remain in place.
+
 ## v0.39.2 — 2026-12-14
 
 - Fix GPT-6.3 Astra silently using Fast when Ultrafast was selected. The speed control now shows the active tier separately from the preference during cooldowns. Account restrictions still apply.
