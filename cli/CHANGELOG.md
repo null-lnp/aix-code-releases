@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.41.2 — 2026-12-14
+
+- GPT-6.3 Astra now requests Ultrafast on eligible OpenAI API and ChatGPT routes instead of falling back to Fast by default. This also applies to subagents and Aix Code. Live tier restrictions and refusal cooldowns still apply.
+
 ## v2.41.1 — 2026-12-14
 
 - Search `/model` by DeepSeek release name or build number. The selected row shows the release, and the details retain the API ID. Aix Code uses the same version mapping.

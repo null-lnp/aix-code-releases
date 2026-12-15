@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.41.1",
-  "notes": "- Search `/model` by DeepSeek release name or build number. The selected row shows the release, and the details retain the API ID. Aix Code uses the same version mapping.",
-  "pub_date": "2026-12-15T02:48:52.687Z",
-  "tag": "cli-v2.41.1",
+  "version": "2.41.2",
+  "notes": "- GPT-6.3 Astra now requests Ultrafast on eligible OpenAI API and ChatGPT routes instead of falling back to Fast by default. This also applies to subagents and Aix Code. Live tier restrictions and refusal cooldowns still apply.",
+  "pub_date": "2026-12-15T03:20:17.042Z",
+  "tag": "cli-v2.41.2",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanlpYU1od3ZtbTVWRTBXenAxVWNrYXBCaElkR2ZISDZjcUFrS3pZMGJtREsrcVpIN3ZYUDR1dmtLUitBZXFwVFdUbkgrZFlxem1EM1JISmJOUFVodUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAyOTMyCWZpbGU6YWl4LTIuNDEuMS13aW5kb3dzLXg4Nl82NC5leGUKczc5WndBT0ljQXZnZThlSFdLb05iUlNBQm1HeFFweXNlOGZidHNRUjZXa0RpK2tGdGFNUU1HUjhONDdlby9vbGwzMWExalJncUU4UEhXa3hORWtxQ1E9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.41.1/aix-2.41.1-windows-x86_64.exe",
-      "sha256": "67ba554553b7de9a955788033d84010d433cd1966f085789e9a2721f688215b7"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZuQXFwWktFeUlJYy8xMlhUK3pwY3dZR2ZHdWtjLytDbmJvbHR2WE8vWldhUWM0SHRoZnQ0TkhZOWNCT3M0bmQ5cUVqRWNLODhJdkFyTXc5NkM0N2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA0ODE2CWZpbGU6YWl4LTIuNDEuMi13aW5kb3dzLXg4Nl82NC5leGUKVTlsSlNvUVh1Y08zbzU5M09BM1lTNHlaN0dGTEZncXhjWElxVnZkdXcvT25BVHc0RmlQTWQ2d2hLYlRvMDRhNWM5bGxWZkczVGxNVThETDJqZE5HQ0E9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.41.2/aix-2.41.2-windows-x86_64.exe",
+      "sha256": "e68ba869f1f4438643dc26b796e015abdf53616a0aaaaed6869089d41fdb34e5"
     }
   }
 }
