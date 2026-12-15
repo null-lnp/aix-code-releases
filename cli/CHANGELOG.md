@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.45.1 — 2026-12-15
+
+- Apply global MCP disables to open and resumed chats, including matching project and plugin entries. Cancel obsolete connections and let slow enabled servers finish discovery in the background after two seconds.
+- Let workers and `/swarm` target models from any signed-in provider with `provider/model` without changing the main model; model and effort are separate. The main agent can find additional IDs with `list_agent_models`; examples are not exhaustive and provider entitlements apply. `/smart @openai/gpt-6.3-astra` sets the active provider’s smart worker model, while `/smart @provider model` configures that provider’s smart model. Also in Aix Code v0.43.1.
+
 ## v2.45.0 — 2026-12-15
 
 - Turn `/btw` and `/side` into independent side chats with bounded context from the main conversation and selected thread. Use `/btw history`, `/btw open <n>`, `/btw reply <text>` or `/copy btw` to manage them. Successful exchanges are scoped to their parent chat; side chats never use tools or steer, queue or modify main history.
