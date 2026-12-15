@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.45.0 — 2026-12-15
+
+- Turn `/btw` and `/side` into independent side chats with bounded context from the main conversation and selected thread. Use `/btw history`, `/btw open <n>`, `/btw reply <text>` or `/copy btw` to manage them. Successful exchanges are scoped to their parent chat; side chats never use tools or steer, queue or modify main history.
+
 ## v2.44.0 — 2026-12-15
 
 - Ask `/btw <question>` or `/side <question>` in an open chat for a separate, bounded-context answer from the current model while it is idle or working. Side questions use no tools, make no file changes, and do not steer, queue, or add to main-chat history; they use model tokens. Bare `/btw` reopens the latest answer, and another question replaces it.

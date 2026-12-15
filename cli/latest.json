@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.44.0",
-  "notes": "- Ask `/btw <question>` or `/side <question>` in an open chat for a separate, bounded-context answer from the current model while it is idle or working. Side questions use no tools, make no file changes, and do not steer, queue, or add to main-chat history; they use model tokens. Bare `/btw` reopens the latest answer, and another question replaces it.",
-  "pub_date": "2026-12-15T16:22:28.055Z",
-  "tag": "cli-v2.44.0",
+  "version": "2.45.0",
+  "notes": "- Turn `/btw` and `/side` into independent side chats with bounded context from the main conversation and selected thread. Use `/btw history`, `/btw open <n>`, `/btw reply <text>` or `/copy btw` to manage them. Successful exchanges are scoped to their parent chat; side chats never use tools or steer, queue or modify main history.",
+  "pub_date": "2026-12-15T17:13:24.649Z",
+  "tag": "cli-v2.45.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aaitHMXJhV3RZck9VUm1tRGtYcDhaSlZQUEEzQlNteGhZYUpRektKcjVrOUFBbFR6T0hSbktBd05rMXQwaUxmWkovYXZheWFmQ0dnYStkS1NnZHQvdmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUxNzQ3CWZpbGU6YWl4LTIuNDQuMC13aW5kb3dzLXg4Nl82NC5leGUKRzNmODlUdEMwaXUwWklFM3o2bXgvSStRL3FlMDdDdE5iUjcxU1VVVlpKM29WM2FjcUxEdUl0dnBQZlIyWUZlU29yaDZVb2tJdlVjZ1dTWDhnMGw3Q3c9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.44.0/aix-2.44.0-windows-x86_64.exe",
-      "sha256": "d29fe438515ca767746d114cbc3eaa312347b6003bb427b9f5c299368a4db13c"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajc4d295bVN6NzZueVpHcm5CWWp6YjU0djE4enFxSUN1aGFoaXlXbXV1R0x1VkxvajI3OVFiUVlkSXgzMVZnT3RTdlZYMG9XQmp3WkMvemx3d0lkaWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU0ODA0CWZpbGU6YWl4LTIuNDUuMC13aW5kb3dzLXg4Nl82NC5leGUKZE4rVzdsSW1TMUE0Y04yWlZRQ2psaFlZL3VaZ0I1ZnZNNmRic2xkZjgyaXdnclMzQmRnajc3Ykx2Snc3SDRhOFk5RVFkMllMNEpnZms4STVrZFBoREE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.45.0/aix-2.45.0-windows-x86_64.exe",
+      "sha256": "98538c45af5a5ad73e88ade74e7cf278fa6f36f0ae339974b811ef74fb1ce93f"
     }
   }
 }
