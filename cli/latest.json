@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.43.0",
-  "notes": "- Run common Windows commands such as `ls`, `rg` and `head` inside Aix. Launch executables directly and use Node for `npm` and `npx` when their JavaScript entry points are available.\n- Local `exec_command` and `!cmd` support quoted arguments, command chains, pipes, `2>&1` and command-scoped `cd`. Unsupported syntax returns an error instead of falling back to PowerShell. Unix and SSH commands are unchanged.",
-  "pub_date": "2026-12-15T14:54:21.836Z",
-  "tag": "cli-v2.43.0",
+  "version": "2.44.0",
+  "notes": "- Ask `/btw <question>` or `/side <question>` in an open chat for a separate, bounded-context answer from the current model while it is idle or working. Side questions use no tools, make no file changes, and do not steer, queue, or add to main-chat history; they use model tokens. Bare `/btw` reopens the latest answer, and another question replaces it.",
+  "pub_date": "2026-12-15T16:22:28.055Z",
+  "tag": "cli-v2.44.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajR4czV2NkhEZGNzQUo3dUVqVUJVUVVFZzIzYVk0ZUtPWDZhcWpra1d2ZzVKNkU1SGNoRy84clFvSTNyUlVPcjFRdkRrQ0lLMEtyWmFOb0FJVmxWelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ2NDYxCWZpbGU6YWl4LTIuNDMuMC13aW5kb3dzLXg4Nl82NC5leGUKSWtUMTR0V0RSNTg3Y1AxbTk1ZDdleDdkaHIxU1R3TlZER3l6N1h2d1JQcHFzeElsd2RZbnNuVzNCQzdNZGEvU244M2QxUlVKNnBJT3RPbWVtRFJEQWc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.43.0/aix-2.43.0-windows-x86_64.exe",
-      "sha256": "021924127be4411eba97426af18f28463f50f510aea1bb6447f401d2f317059d"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aaitHMXJhV3RZck9VUm1tRGtYcDhaSlZQUEEzQlNteGhZYUpRektKcjVrOUFBbFR6T0hSbktBd05rMXQwaUxmWkovYXZheWFmQ0dnYStkS1NnZHQvdmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUxNzQ3CWZpbGU6YWl4LTIuNDQuMC13aW5kb3dzLXg4Nl82NC5leGUKRzNmODlUdEMwaXUwWklFM3o2bXgvSStRL3FlMDdDdE5iUjcxU1VVVlpKM29WM2FjcUxEdUl0dnBQZlIyWUZlU29yaDZVb2tJdlVjZ1dTWDhnMGw3Q3c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.44.0/aix-2.44.0-windows-x86_64.exe",
+      "sha256": "d29fe438515ca767746d114cbc3eaa312347b6003bb427b9f5c299368a4db13c"
     }
   }
 }

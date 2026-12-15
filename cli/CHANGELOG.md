@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.44.0 — 2026-12-15
+
+- Ask `/btw <question>` or `/side <question>` in an open chat for a separate, bounded-context answer from the current model while it is idle or working. Side questions use no tools, make no file changes, and do not steer, queue, or add to main-chat history; they use model tokens. Bare `/btw` reopens the latest answer, and another question replaces it.
+
 ## v2.43.0 — 2026-12-15
 
 - Run common Windows commands such as `ls`, `rg` and `head` inside Aix. Launch executables directly and use Node for `npm` and `npx` when their JavaScript entry points are available.
