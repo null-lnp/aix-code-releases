@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.39.2 — 2026-12-14
+
+- Fix GPT-6.3 Astra silently using Fast when Ultrafast was selected. The speed control now shows the active tier separately from the preference during cooldowns. Account restrictions still apply.
+
 ## v0.39.1 — 2026-12-14
 
 - The DeepSeek picker shows V4.1 Flash 1214 and V4 Pro 0813 alongside their actual API IDs. Search by release number or model ID. Existing favorites and saved chats keep their IDs.

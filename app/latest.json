@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.39.1",
-  "notes": "- The DeepSeek picker shows V4.1 Flash 1214 and V4 Pro 0813 alongside their actual API IDs. Search by release number or model ID. Existing favorites and saved chats keep their IDs.",
-  "pub_date": "2026-12-15T02:49:15.873Z",
-  "tag": "app-v0.39.1",
+  "version": "0.39.2",
+  "notes": "- Fix GPT-6.3 Astra silently using Fast when Ultrafast was selected. The speed control now shows the active tier separately from the preference during cooldowns. Account restrictions still apply.",
+  "pub_date": "2026-12-15T03:20:37.171Z",
+  "tag": "app-v0.39.2",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aai9qb055TTAwd1V6dVliMWJLOXBOcVU3RU56NVdLOE43c0FvV09jOUsvbllvVmVaQ2MzYTF5VzNwMHE5SzJoL3lOWkFvcXRYRTZsTGw5aytTaWEydUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAyNzMxCWZpbGU6QWl4IENvZGVfMC4zOS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM5LjEKd1NsL1V3dEhBc3NXOHZxb21aLzNwcG5RV0ZlaE41RnY0MERxbjRha092OFliK0lhb1prc3liaDVQWDMycENSSWorMjVKS2poRC9uK21tL2FZdDh0Qnc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.1/aix-code-0.39.1-x64-setup.exe",
-      "sha256": "d8324af2797bde6ea3ca0c0f87d950f144429f8e2ce2efa7c43994ba301c2330"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aait0U0JHRlNVQ0hBWkxwU2dsbHB6UnJEMWJjb0lPMDU4M3BGdEZuNUpJNHNRT0JFWGJualV2QXR4S1UwMDFDYWVsUUtkK3VYRkxuUitDK0RUdGg1cWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA0NjQ4CWZpbGU6QWl4IENvZGVfMC4zOS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM5LjIKa0JZdUVOak1PNTc1WWE3Sk5kQ0pLNmEzamRDS1ZnV3VjajlESnZWcGxXdmdQNTBJVnZyQ0VIeEZPbmNldFJvMzJxVlp6Z0lUSDlxOE03NHdsRGtMQVE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.2/aix-code-0.39.2-x64-setup.exe",
+      "sha256": "28a4c334b21175861f25b1f7b957f3e71eed023dac999f0244b3dddea3ebada9"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aai9qb055TTAwd1V6dVliMWJLOXBOcVU3RU56NVdLOE43c0FvV09jOUsvbllvVmVaQ2MzYTF5VzNwMHE5SzJoL3lOWkFvcXRYRTZsTGw5aytTaWEydUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAyNzMxCWZpbGU6QWl4IENvZGVfMC4zOS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM5LjEKd1NsL1V3dEhBc3NXOHZxb21aLzNwcG5RV0ZlaE41RnY0MERxbjRha092OFliK0lhb1prc3liaDVQWDMycENSSWorMjVKS2poRC9uK21tL2FZdDh0Qnc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.1/aix-code-0.39.1-x64-setup.exe",
-      "sha256": "d8324af2797bde6ea3ca0c0f87d950f144429f8e2ce2efa7c43994ba301c2330"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aait0U0JHRlNVQ0hBWkxwU2dsbHB6UnJEMWJjb0lPMDU4M3BGdEZuNUpJNHNRT0JFWGJualV2QXR4S1UwMDFDYWVsUUtkK3VYRkxuUitDK0RUdGg1cWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA0NjQ4CWZpbGU6QWl4IENvZGVfMC4zOS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM5LjIKa0JZdUVOak1PNTc1WWE3Sk5kQ0pLNmEzamRDS1ZnV3VjajlESnZWcGxXdmdQNTBJVnZyQ0VIeEZPbmNldFJvMzJxVlp6Z0lUSDlxOE03NHdsRGtMQVE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.2/aix-code-0.39.2-x64-setup.exe",
+      "sha256": "28a4c334b21175861f25b1f7b957f3e71eed023dac999f0244b3dddea3ebada9"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanhaMFNUOHo5OEx5bHl1aGNtZXNwWDRZVmN0dmtpd09rakNMQVozSXJqNlRNeFFaenBVblRuTW1jUlBCemdFSXFRWjdzYW1FelVoWElWQmd5K005SGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAyNzMxCWZpbGU6QWl4IENvZGVfMC4zOS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjM5LjEKY2k5RktPMFJjeTZVQXcwUVR5UjFkVmUyOGMxa2sxVllvUEdBYk1nTS9vUkljV2Iyam95Nk9wVWZSSndIc2dndW80MmpsZ1pWU0hQU29ndWkySHAwQ0E9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.1/aix-code-0.39.1-x64.msi",
-      "sha256": "b5fedb62fe23aa3c85cb24785700b54ad5d6d4b4d8b19237fd49f6c474f37224"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajJQbkRzMjVKUU45UE9kNzZIOENiNjNvVTFGSnhvZGNFRkhXYWZMcmJOOGRxREtENHEraUtmcW0zR1RZdzJMSmxkZXZ1N1ZHQytrZXdKSlM2TWtPcmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA0NjQ4CWZpbGU6QWl4IENvZGVfMC4zOS4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjM5LjIKSTBoWEIyeGloQ3M4bHFFQUQ4TnRoeGZETUp4cXhNRFpGajIrd1RqOEpXTExSMEwzTnFIdFowK1Foc3lmSy95KzBiYzJnNDdwN0pGT0VvbWRmVVdRREE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.39.2/aix-code-0.39.2-x64.msi",
+      "sha256": "be082a65ff68825f431db05f183181a1ed908c34d7eec1c7f4750a71df8c1140"
     }
   }
 }
