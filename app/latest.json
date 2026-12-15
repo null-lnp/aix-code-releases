@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.41.0",
-  "notes": "- Local Windows tool calls and `!cmd` run common builtins inside Aix Code and launch executables directly. The shared CLI runner uses Node for `npm` and `npx` when their JavaScript entry points are available.\n- Chain commands, pipe output, merge stderr with `2>&1` and use `cd` within a single command. Unsupported syntax returns an error instead of falling back to PowerShell. The interactive Terminal pane now starts `cmd.exe /d` on Windows. Unix and SSH commands are unchanged.",
-  "pub_date": "2026-12-15T14:54:48.792Z",
-  "tag": "app-v0.41.0",
+  "version": "0.42.0",
+  "notes": "- Ask `/btw <question>` or `/side <question>` in an open chat for a separate, bounded-context answer from the current model while it is idle or working. Side questions use no tools, make no file changes, and do not steer, queue, or add to main-chat history; they use model tokens. Bare `/btw` reopens the latest answer, and another question replaces it.",
+  "pub_date": "2026-12-15T16:23:06.941Z",
+  "tag": "app-v0.42.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanducHF2cmdReHpxanVVRjBySFRQZEhJajV3NVI5dVlxeTNVbXJGQVFLeHlJWEpJSnQrd01ETUtVVFJMaWFFVXFHdWphQmVLRSsxcnh3bEw4V05DTVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ2MzgxCWZpbGU6QWl4IENvZGVfMC40MS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQxLjAKc1owNzdnZ2FFZmlEdmV0cEs5WGVzZ1hVc1k2MkxvODJZQWdkeUdtNjBFcFpJRVJRYnNmSW5zS3pzMGc2SFA2RG4vKzV1M1praHFSdEx1a2tpUEp5Q3c9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.41.0/aix-code-0.41.0-x64-setup.exe",
-      "sha256": "0587c5f5b85d796288ba901b364ec212dccf6347d3eb13831bfe3075f439fe65"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajNiUXl3MnRoT3QvWUcvZS9XYzFCUDNsWGF1T2dIQUxmMDgxeGVrR2V3MU54UUpqYXkvKzNxVFdhYzBkbXk0SHh6WE4vbTFKem9pSjFHdXJmZFR3QVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUxNjIwCWZpbGU6QWl4IENvZGVfMC40Mi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQyLjAKaTBHZ2tmbnRqT3RJemdIT2ZxeXRGR1NqYlNrZTlGcVZIUjU2K2ZCTHNOeFJWUDhhWXJ1c29Bc2NRSE1nRHQrUW9HdHVtY3EydmFodW41OGhDTTI0Q3c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.42.0/aix-code-0.42.0-x64-setup.exe",
+      "sha256": "cbbd7719f823ba472b8d91d20bea17ffdf55deb08e6ce0d59a1e58d13b4bb4cc"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanducHF2cmdReHpxanVVRjBySFRQZEhJajV3NVI5dVlxeTNVbXJGQVFLeHlJWEpJSnQrd01ETUtVVFJMaWFFVXFHdWphQmVLRSsxcnh3bEw4V05DTVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ2MzgxCWZpbGU6QWl4IENvZGVfMC40MS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQxLjAKc1owNzdnZ2FFZmlEdmV0cEs5WGVzZ1hVc1k2MkxvODJZQWdkeUdtNjBFcFpJRVJRYnNmSW5zS3pzMGc2SFA2RG4vKzV1M1praHFSdEx1a2tpUEp5Q3c9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.41.0/aix-code-0.41.0-x64-setup.exe",
-      "sha256": "0587c5f5b85d796288ba901b364ec212dccf6347d3eb13831bfe3075f439fe65"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajNiUXl3MnRoT3QvWUcvZS9XYzFCUDNsWGF1T2dIQUxmMDgxeGVrR2V3MU54UUpqYXkvKzNxVFdhYzBkbXk0SHh6WE4vbTFKem9pSjFHdXJmZFR3QVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUxNjIwCWZpbGU6QWl4IENvZGVfMC40Mi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQyLjAKaTBHZ2tmbnRqT3RJemdIT2ZxeXRGR1NqYlNrZTlGcVZIUjU2K2ZCTHNOeFJWUDhhWXJ1c29Bc2NRSE1nRHQrUW9HdHVtY3EydmFodW41OGhDTTI0Q3c9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.42.0/aix-code-0.42.0-x64-setup.exe",
+      "sha256": "cbbd7719f823ba472b8d91d20bea17ffdf55deb08e6ce0d59a1e58d13b4bb4cc"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajJJK013QUxwQXFnakpBdFFUTUpwUkduVWYrZmY3YllYQUNBN1hOTzlHMVVoSE9DNVgrRVdXUC9wZXZEMENTby9MdllYN0pxaVE5WWZGc21JbFNYZ2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ2MzgxCWZpbGU6QWl4IENvZGVfMC40MS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQxLjAKblZyS1lEbmxTS01tME13OWxLWU9QM2NVdkgvTkhhOVQzeC80R1lkZHd6TXNheFlXVEpDZVRqK1dxdGNSY1I0ZVlHU1R3bmRlMDRJcHJoMzByRThFREE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.41.0/aix-code-0.41.0-x64.msi",
-      "sha256": "3663923e7af67c8a08a751d3c21ca06943d81b2f8adc327a4fdac3ddab0d220b"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aait5aUJ1VGFrZ1BtZGsveVNSTllNeGZRWDVwaVdaWTUzWnlyMVJuRngwanFjWWdtVFVWV2t6bWpnbkFiT1hGUUQ2ejZZQk5OZ09pckFldWpWYzRlbEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUxNjIwCWZpbGU6QWl4IENvZGVfMC40Mi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQyLjAKUDQ5Nk1jY1VlakhmTG0xSkEyMjhNVWhNa2NEclIyMERhL0xqRVBnRk5yNWlzT2NoQ05IZGc3VnJlMTg2S2tVakZRNW12NXZEUndQUDVwVlF1RkVQQ0E9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.42.0/aix-code-0.42.0-x64.msi",
+      "sha256": "5b804cea6127a90b5eb45b0793f0195faff20bea295d0de8fe878dd813f05590"
     }
   }
 }
