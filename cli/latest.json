@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.41.0",
-  "notes": "- `aix login deepseek` and `DEEPSEEK_API_KEY` configure the built-in DeepSeek provider. `/model` includes Flash, V4 Pro and the live account catalog. Preserve provider-specific reasoning across tool calls and support Flash vision and DeepSeek effort levels.\n- Aix Code now supports `/system` before the first message, as the terminal already does.\n- Disable Rust incremental caches by default in source builds to limit disk growth across versions.",
-  "pub_date": "2026-12-15T00:57:20.251Z",
-  "tag": "cli-v2.41.0",
+  "version": "2.41.1",
+  "notes": "- Search `/model` by DeepSeek release name or build number. The selected row shows the release, and the details retain the API ID. Aix Code uses the same version mapping.",
+  "pub_date": "2026-12-15T02:48:52.687Z",
+  "tag": "cli-v2.41.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajNFa2s5dVhnOVNLUDg1S09ad1Q5YTJpcHJMSlVTdG41ZEpjYzczSlV5ekJqZWtaWXpreExWTHdvc2lSbjcvSE9lSXk5dTRnRG9SYkRPYW0rMVZ5TEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk2MjQwCWZpbGU6YWl4LTIuNDEuMC13aW5kb3dzLXg4Nl82NC5leGUKcFFKSHBkNnV5MEtYT0NtU2FtbHBqVzIrRFF5RGJISU9NN0tUbWs4bTdPemtXenU5RlY3b0lNY1dKVUV0MmhqM2V0Uks0QndLZ1lkZjAyQmpBYWtEQkE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.41.0/aix-2.41.0-windows-x86_64.exe",
-      "sha256": "dcc45b9e9b6cee5ea4d0cf51d237eeddec1db8fe0752e8c05cbfc21731495513"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanlpYU1od3ZtbTVWRTBXenAxVWNrYXBCaElkR2ZISDZjcUFrS3pZMGJtREsrcVpIN3ZYUDR1dmtLUitBZXFwVFdUbkgrZFlxem1EM1JISmJOUFVodUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAyOTMyCWZpbGU6YWl4LTIuNDEuMS13aW5kb3dzLXg4Nl82NC5leGUKczc5WndBT0ljQXZnZThlSFdLb05iUlNBQm1HeFFweXNlOGZidHNRUjZXa0RpK2tGdGFNUU1HUjhONDdlby9vbGwzMWExalJncUU4UEhXa3hORWtxQ1E9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.41.1/aix-2.41.1-windows-x86_64.exe",
+      "sha256": "67ba554553b7de9a955788033d84010d433cd1966f085789e9a2721f688215b7"
     }
   }
 }

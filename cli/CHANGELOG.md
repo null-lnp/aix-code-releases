@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.41.1 — 2026-12-14
+
+- Search `/model` by DeepSeek release name or build number. The selected row shows the release, and the details retain the API ID. Aix Code uses the same version mapping.
+
 ## v2.41.0 — 2026-12-14
 
 - `aix login deepseek` and `DEEPSEEK_API_KEY` configure the built-in DeepSeek provider. `/model` includes Flash, V4 Pro and the live account catalog. Preserve provider-specific reasoning across tool calls and support Flash vision and DeepSeek effort levels.
