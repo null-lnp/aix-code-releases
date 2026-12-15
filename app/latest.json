@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.43.0",
-  "notes": "- `/btw <question>` and `/side <question>` now open a split side chat with its own composer and follow-ups. Side context includes the main chat and selected thread; side chats use no tools, tokens from the current model, and never steer, queue or modify main-chat history. History reopens earlier threads; close hides without deleting, while Stop cancels only the side request. Successful exchanges are saved separately under the parent chat.",
-  "pub_date": "2026-12-15T17:14:02.306Z",
-  "tag": "app-v0.43.0",
+  "version": "0.43.1",
+  "notes": "- Apply global MCP disables to open and resumed chats, including matching project and plugin entries. Cancel obsolete connections and let slow enabled servers finish discovery in the background after two seconds.\n- Let workers and `/swarm` target models from any signed-in provider with `provider/model` without changing the main model; model and effort are separate. The main agent can find additional IDs with `list_agent_models`; examples are not exhaustive and provider entitlements apply. `/smart @openai/gpt-6.3-astra` sets the active provider’s smart worker model, while `/smart @provider model` configures that provider’s smart model. Also in aix CLI v2.45.1.",
+  "pub_date": "2026-12-15T19:52:10.390Z",
+  "tag": "app-v0.43.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajBXdXo1NXRueXhNdEdJaFlwY2dXY3pDcWtydFA1c0E0WXFLWmlQbEJ1eHd3ZXFnWURsZEdibi9YOXV5a2JDOWwzaUdJQkgwZ1lMLytiUWZpUU9TYndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU0NTkwCWZpbGU6QWl4IENvZGVfMC40My4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQzLjAKZTFoVjhSNkJXTWVYRUg2T0F4NWgyUlhHbHRONGVhN050TDRkUi9EVlR6TEdnTm5rVkVRVUYvVHpybEpiMHVCZldBUE5JUjhZYjM2RVYxR0pyODJsQnc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.43.0/aix-code-0.43.0-x64-setup.exe",
-      "sha256": "92bfdec4834d1285c47ef7974ee161d7db415ecd03fc3fe4847b0593595bd176"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aandqRkFIUGFaNlF0UERXOGJ0SVpMUGdWUVQ1ZnpWbm5HNjlYYjNXUFMrU2ZBQ1JRVlJWRE9FMXJKbFFTRlZEY1ROK3VXSGJiVzdqRjg5SWdqeWx5MFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0MTM3CWZpbGU6QWl4IENvZGVfMC40My4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQzLjEKUGdSS2czUGJzTktmQWYvejF1a09LdHdndnRMMURDV3ZDOSttc3JLeE5JYmJzNmt6b3c4VHdQdDRpUTV3SzVmZXdjNTlkMkJDTnZLWkVGQXJodFZORGc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.43.1/aix-code-0.43.1-x64-setup.exe",
+      "sha256": "231e641382b242c6a887b8fbfd4192cf0f18d44da9613f8f404439b31a908c4f"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajBXdXo1NXRueXhNdEdJaFlwY2dXY3pDcWtydFA1c0E0WXFLWmlQbEJ1eHd3ZXFnWURsZEdibi9YOXV5a2JDOWwzaUdJQkgwZ1lMLytiUWZpUU9TYndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU0NTkwCWZpbGU6QWl4IENvZGVfMC40My4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQzLjAKZTFoVjhSNkJXTWVYRUg2T0F4NWgyUlhHbHRONGVhN050TDRkUi9EVlR6TEdnTm5rVkVRVUYvVHpybEpiMHVCZldBUE5JUjhZYjM2RVYxR0pyODJsQnc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.43.0/aix-code-0.43.0-x64-setup.exe",
-      "sha256": "92bfdec4834d1285c47ef7974ee161d7db415ecd03fc3fe4847b0593595bd176"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aandqRkFIUGFaNlF0UERXOGJ0SVpMUGdWUVQ1ZnpWbm5HNjlYYjNXUFMrU2ZBQ1JRVlJWRE9FMXJKbFFTRlZEY1ROK3VXSGJiVzdqRjg5SWdqeWx5MFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0MTM3CWZpbGU6QWl4IENvZGVfMC40My4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQzLjEKUGdSS2czUGJzTktmQWYvejF1a09LdHdndnRMMURDV3ZDOSttc3JLeE5JYmJzNmt6b3c4VHdQdDRpUTV3SzVmZXdjNTlkMkJDTnZLWkVGQXJodFZORGc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.43.1/aix-code-0.43.1-x64-setup.exe",
+      "sha256": "231e641382b242c6a887b8fbfd4192cf0f18d44da9613f8f404439b31a908c4f"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajJaQVlacm1GODVBejB6VDRxRG9CcFJFY3NvTjNDNllOdHNMTjFaR0dIRkJiZ0t1MjJja0tsb1h6V213V2xidTg5MFhsYjA3WTh3THBlQnExbC9IMEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU0NTkwCWZpbGU6QWl4IENvZGVfMC40My4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQzLjAKWEJKU3JtUHRBZW5uN2hWeXhjMExnbE9oMUNFYzk4bURGcDMxQlhEa0VvbFVEQkdvdldHS2xOeWd6dWZnQlRyMjlPTkhka3piZ1lJWTJ6WDRZTWFLQ3c9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.43.0/aix-code-0.43.0-x64.msi",
-      "sha256": "a4ae31855313a0af44010e381eee1e4af05f047ca245008784b67562a05f72a0"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajcrcE9NYmU0MDZMQ2hCV0taUC9pR1J2OVUxdDYrL0wzdEhGbVRaSWZLS2p4RUhxM3cxWllnUkl0QkQ2RTFsaW5GbTRQN0ltWEwyaWRHeUc0Qk5wdFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0MTM3CWZpbGU6QWl4IENvZGVfMC40My4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQzLjEKWHVPdGJyNjZHbDhVc2cya3lITVAyZ0M4Nm5LN0JVaW9DOTk2VVNzMjYvaklSNm01WnFMaFhaaG55UFVleHdXMVZXa0FYUlB5eGdBU3pZOENnOEx3QXc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.43.1/aix-code-0.43.1-x64.msi",
+      "sha256": "92480907e2b50da24a1cfc62e59acb32993367e63bc10dc5343270564a3f4241"
     }
   }
 }
