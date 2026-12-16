@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.43.2 — 2026-12-16
+
+- Preserve `max` effort for Refuseless Kimi K3.1 Pro Abliterated and DeepSeek V4.1 Flash; Kimi also supports `low` and `high`. Direct DeepSeek `max` and local Flash reasoning replay remain supported. Also in aix CLI v2.45.2.
+
 ## v0.43.1 — 2026-12-15
 
 - Apply global MCP disables to open and resumed chats, including matching project and plugin entries. Cancel obsolete connections and let slow enabled servers finish discovery in the background after two seconds.
