@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.44.0 — 2026-12-18
+
+- Office shows when helpers finished, separately from runtime. Hover the age or open the inspector for the exact local time. New reports retain timestamps when reopened, including helpers that finished while Office was closed.
+- Keep System, Light and Dark or choose E-girl Anime, Abyss, Matcha Paper or Ember in Settings → General → Appearance. Add local JSON themes with global and per-area tokens, copy an AI prompt or starter, and reload without restarting. The theme folder is shared with aix CLI v2.46.0.
+
 ## v0.43.2 — 2026-12-16
 
 - Preserve `max` effort for Refuseless Kimi K3.1 Pro Abliterated and DeepSeek V4.1 Flash; Kimi also supports `low` and `high`. Direct DeepSeek `max` and local Flash reasoning replay remain supported. Also in aix CLI v2.45.2.

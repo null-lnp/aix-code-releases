@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.43.2",
-  "notes": "- Preserve `max` effort for Refuseless Kimi K3.1 Pro Abliterated and DeepSeek V4.1 Flash; Kimi also supports `low` and `high`. Direct DeepSeek `max` and local Flash reasoning replay remain supported. Also in aix CLI v2.45.2.",
-  "pub_date": "2026-12-16T15:04:37.033Z",
-  "tag": "app-v0.43.2",
+  "version": "0.44.0",
+  "notes": "- Office shows when helpers finished, separately from runtime. Hover the age or open the inspector for the exact local time. New reports retain timestamps when reopened, including helpers that finished while Office was closed.\n- Keep System, Light and Dark or choose E-girl Anime, Abyss, Matcha Paper or Ember in Settings → General → Appearance. Add local JSON themes with global and per-area tokens, copy an AI prompt or starter, and reload without restarting. The theme folder is shared with aix CLI v2.46.0.",
+  "pub_date": "2026-12-18T20:26:02.801Z",
+  "tag": "app-v0.44.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZpZDNjU2p6SFdzM1ZZWjhmZEhYQWp5MU9SWDJUZ0NwbjFObmtmMk9DNVNhNXlmaFoxRjlibG9NQUNLdEEvWll4MGJxdGFOZHBkVytiUTVkL1poNlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMzMjY1CWZpbGU6QWl4IENvZGVfMC40My4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQzLjIKKzdUWDRpUjNNUUlCVUw1cXZZQkVJTG52dFJKYVVVQ2ZYaHgrbGZSKzNMemx5STlCQ0FVSGEyRkJrSWlKUEdUbG1QcUJnNTN1cmc0NVhFWHFlTFc4Q3c9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.43.2/aix-code-0.43.2-x64-setup.exe",
-      "sha256": "01e7850b79adf4e857e611b9b4a582601d794b6a8760d8091ba1d190cfed1022"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aano5U3lxZm5LTUdiZUw4NlpsMkwzdEpoRFFwOFV2SjFORk50Wk5rR0R0ekI2TlVqSVFJOUpYOEJwNStKZ0hBaTZUYVR3dytQcXE1bG94Z1VqVDJPYndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1NTU2CWZpbGU6QWl4IENvZGVfMC40NC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ0LjAKMkxyV0N6cUZ2S0tiN1NmOEEzYVk0OExGWXc4T0xGR1VPVVpKdXFmeXZ4ZlJSeGQvMnBxbWxUMFNxd1lLbXBIam5TamkrWElmcCtST1VmMkJXZVFxQlE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.44.0/aix-code-0.44.0-x64-setup.exe",
+      "sha256": "0c2098b0b77fd74c395ee4bc0d2036284d82cb279acdac625d83aa2b4e9d2037"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajZpZDNjU2p6SFdzM1ZZWjhmZEhYQWp5MU9SWDJUZ0NwbjFObmtmMk9DNVNhNXlmaFoxRjlibG9NQUNLdEEvWll4MGJxdGFOZHBkVytiUTVkL1poNlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMzMjY1CWZpbGU6QWl4IENvZGVfMC40My4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQzLjIKKzdUWDRpUjNNUUlCVUw1cXZZQkVJTG52dFJKYVVVQ2ZYaHgrbGZSKzNMemx5STlCQ0FVSGEyRkJrSWlKUEdUbG1QcUJnNTN1cmc0NVhFWHFlTFc4Q3c9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.43.2/aix-code-0.43.2-x64-setup.exe",
-      "sha256": "01e7850b79adf4e857e611b9b4a582601d794b6a8760d8091ba1d190cfed1022"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aano5U3lxZm5LTUdiZUw4NlpsMkwzdEpoRFFwOFV2SjFORk50Wk5rR0R0ekI2TlVqSVFJOUpYOEJwNStKZ0hBaTZUYVR3dytQcXE1bG94Z1VqVDJPYndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1NTU2CWZpbGU6QWl4IENvZGVfMC40NC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ0LjAKMkxyV0N6cUZ2S0tiN1NmOEEzYVk0OExGWXc4T0xGR1VPVVpKdXFmeXZ4ZlJSeGQvMnBxbWxUMFNxd1lLbXBIam5TamkrWElmcCtST1VmMkJXZVFxQlE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.44.0/aix-code-0.44.0-x64-setup.exe",
+      "sha256": "0c2098b0b77fd74c395ee4bc0d2036284d82cb279acdac625d83aa2b4e9d2037"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajNLYy9jOGZieklsYVlXaFhpZmJwUHVkS28vWHk0OHJRNm5tVVR2VTF2NmhYcExwNzU4YmMzbzlMYjd3cE9GTjA0UVZneFRKWnRBakNVaS9vM1NqcUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMzMjY1CWZpbGU6QWl4IENvZGVfMC40My4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQzLjIKL2hmaGdPUFY4a01nQWNzWlByUkJrM0xlNVVjUFRBdU1jd0UwTVZhZTBBNnE4RGdtdG5FYTJFRnFvQTIvbWt5MWZ2TG5PUWI5bnc3aHlKREo5NFlXRFE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.43.2/aix-code-0.43.2-x64.msi",
-      "sha256": "d46c52cf9db8479dbbab81b26c611b6d9c9b071f7070bbf9224688b2d8fad266"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajJsc05lc09QV251VWI1MG5ZbUlRSzRlMnl1MVc4S2xKOG4yNXJyOUZ6aVZPaUx3WnFScDgzcm14dTNoWmwzK3c0RFRvVER4dXlHR2NGeGttSktHeHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1NTU2CWZpbGU6QWl4IENvZGVfMC40NC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQ0LjAKcVh6RjFRT0FjSjhSOGE4MTZ3NlFWdzY1clAwSnlJd2F3TlBNU3M5NXY0UVJuWGtxT3k5K3JQV2RPZUs4T1BnMGIwQ3pCOWRPRHZvVmwxbTdMek5EQnc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.44.0/aix-code-0.44.0-x64.msi",
+      "sha256": "7e3086dcb347bbe22327eea3afc3d6b09e7c4eb1272843cfb0fdfd1af88ac3de"
     }
   }
 }
