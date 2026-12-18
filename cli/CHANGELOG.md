@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.46.0 — 2026-12-18
+
+- `/agents` lists recent saved workers with finish ages and local timestamps. New saved reports retain their finish times across restarts. The inspector also shows the exact finish time.
+- Use `/theme` to list or switch palettes, including E-girl Anime, Abyss, Matcha Paper, Ember and JSON files in `~/.aix/themes`. `/theme default` restores the original look. Aix Code v0.44.0 shares the theme folder and adds desktop layout overrides, artwork and a copyable AI prompt.
+
 ## v2.45.2 — 2026-12-16
 
 - Preserve `max` effort for Refuseless Kimi K3.1 Pro Abliterated and DeepSeek V4.1 Flash; Kimi also supports `low` and `high`. Direct DeepSeek `max` and local Flash reasoning replay remain supported. Also in Aix Code v0.43.2.

@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.45.2",
-  "notes": "- Preserve `max` effort for Refuseless Kimi K3.1 Pro Abliterated and DeepSeek V4.1 Flash; Kimi also supports `low` and `high`. Direct DeepSeek `max` and local Flash reasoning replay remain supported. Also in Aix Code v0.43.2.",
-  "pub_date": "2026-12-16T15:03:54.949Z",
-  "tag": "cli-v2.45.2",
+  "version": "2.46.0",
+  "notes": "- `/agents` lists recent saved workers with finish ages and local timestamps. New saved reports retain their finish times across restarts. The inspector also shows the exact finish time.\n- Use `/theme` to list or switch palettes, including E-girl Anime, Abyss, Matcha Paper, Ember and JSON files in `~/.aix/themes`. `/theme default` restores the original look. Aix Code v0.44.0 shares the theme folder and adds desktop layout overrides, artwork and a copyable AI prompt.",
+  "pub_date": "2026-12-18T20:20:16.688Z",
+  "tag": "cli-v2.46.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajVsVUhqUnpEa3pxekpmU2wxMzlHcTBQZlYzRkJGUnNMNTlJbWRySjE2dVZHV0g5cmw3VkdkZC85U3ByS1FBdmFZZHVGVlJDdFVwTUtRMTNmREJycXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMzNDM0CWZpbGU6YWl4LTIuNDUuMi13aW5kb3dzLXg4Nl82NC5leGUKMHZlVEt5bkFLT3JWNGY3b1AwY1c4TWpPVHZuT0E3ZkFDWjRONkY4NkZNTjlQRnB0TWx1M205a3c1YUJ4VEJ6bG82V3BuYjFLbzFFK00xQ2p3b0tPQ2c9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.45.2/aix-2.45.2-windows-x86_64.exe",
-      "sha256": "da9edd5276924c7249f554550abcd1dcb858a13f365e3bfc47431150c91d1680"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajRPZHB6ajA0UEZxNXgxMHRyYUExT0cvbkdZNk9SbjFZME1oU3NxNkJhN0xWWi9rOEdjUDZ6cG12RTdaN0R5dUVBNGZqMVArVERGU1l5MW9sOHNSdlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1MjE2CWZpbGU6YWl4LTIuNDYuMC13aW5kb3dzLXg4Nl82NC5leGUKUE1CNzZYOEdMTFFRdEJKR2Ivc3Yya0JHS0JsQTBNR3lZZklNL1dMR1ZISVNtVGJQOUdDQTdZSGZobWpYT0RPclc5Q290RHdNNytXWHlWYW9ZeGpmQkE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.46.0/aix-2.46.0-windows-x86_64.exe",
+      "sha256": "073a0ef66388903112045e632376a22bd83ff8356891fb402e8fba48e3b739c5"
     }
   }
 }
