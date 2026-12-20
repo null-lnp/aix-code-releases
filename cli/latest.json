@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.46.0",
-  "notes": "- `/agents` lists recent saved workers with finish ages and local timestamps. New saved reports retain their finish times across restarts. The inspector also shows the exact finish time.\n- Use `/theme` to list or switch palettes, including E-girl Anime, Abyss, Matcha Paper, Ember and JSON files in `~/.aix/themes`. `/theme default` restores the original look. Aix Code v0.44.0 shares the theme folder and adds desktop layout overrides, artwork and a copyable AI prompt.",
-  "pub_date": "2026-12-18T20:20:16.688Z",
-  "tag": "cli-v2.46.0",
+  "version": "2.47.0",
+  "notes": "- Add `/skydive <question>` for read-only Windows screen guidance with an active ChatGPT sign-in. Review screen sharing before a screenshot is sent; the guide can point without moving the real mouse. No API-key fallback.\n- Share the screenshot request, action validation and themed pointer with Aix Code v0.45.0. The desktop app adds a floating voice/text bar, explicit step approvals and steering. Neither client launches the ChatGPT app or uses its live video service.",
+  "pub_date": "2026-12-20T05:00:24.898Z",
+  "tag": "cli-v2.47.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajRPZHB6ajA0UEZxNXgxMHRyYUExT0cvbkdZNk9SbjFZME1oU3NxNkJhN0xWWi9rOEdjUDZ6cG12RTdaN0R5dUVBNGZqMVArVERGU1l5MW9sOHNSdlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1MjE2CWZpbGU6YWl4LTIuNDYuMC13aW5kb3dzLXg4Nl82NC5leGUKUE1CNzZYOEdMTFFRdEJKR2Ivc3Yya0JHS0JsQTBNR3lZZklNL1dMR1ZISVNtVGJQOUdDQTdZSGZobWpYT0RPclc5Q290RHdNNytXWHlWYW9ZeGpmQkE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.46.0/aix-2.46.0-windows-x86_64.exe",
-      "sha256": "073a0ef66388903112045e632376a22bd83ff8356891fb402e8fba48e3b739c5"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajBlcFM3c001ZkxHZUZXTzdaaTdXM1NlODJlMVNNbU83NlB2eWZjMlVNUUN2RmFVUCt0ZGI0RFdBY3ZBVlpRMFoyZStKTnp3WDNPeVd5Z1YzbTFmQWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQyODI0CWZpbGU6YWl4LTIuNDcuMC13aW5kb3dzLXg4Nl82NC5leGUKbkt4RG4rYTNRb0M0Uzh1TmRRZXFwMXQ5RWh1SDJQa1k5TExtTEY5YW51QkNXODRHM2FRUGY1blVRZUxHS1VmYUpjMlA0aXE2NXJXallQTTVpN2Y5RGc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.47.0/aix-2.47.0-windows-x86_64.exe",
+      "sha256": "e336eba39bc353067a4b0e2ac35101b657ecdf1d36ac892d39745bc961945d66"
     }
   }
 }

@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.47.0 — 2026-12-20
+
+- Add `/skydive <question>` for read-only Windows screen guidance with an active ChatGPT sign-in. Review screen sharing before a screenshot is sent; the guide can point without moving the real mouse. No API-key fallback.
+- Share the screenshot request, action validation and themed pointer with Aix Code v0.45.0. The desktop app adds a floating voice/text bar, explicit step approvals and steering. Neither client launches the ChatGPT app or uses its live video service.
+
 ## v2.46.0 — 2026-12-18
 
 - `/agents` lists recent saved workers with finish ages and local timestamps. New saved reports retain their finish times across restarts. The inspector also shows the exact finish time.
