@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.47.1 — 2026-12-20
+
+- Remove `/skydive` and its screen request and control code. Restore v2.46.0 behavior, including custom themes and subagent finish times. The matching Aix Code rollback is v0.45.1.
+
 ## v2.47.0 — 2026-12-20
 
 - Add `/skydive <question>` for read-only Windows screen guidance with an active ChatGPT sign-in. Review screen sharing before a screenshot is sent; the guide can point without moving the real mouse. No API-key fallback.

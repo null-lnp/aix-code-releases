@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.47.0",
-  "notes": "- Add `/skydive <question>` for read-only Windows screen guidance with an active ChatGPT sign-in. Review screen sharing before a screenshot is sent; the guide can point without moving the real mouse. No API-key fallback.\n- Share the screenshot request, action validation and themed pointer with Aix Code v0.45.0. The desktop app adds a floating voice/text bar, explicit step approvals and steering. Neither client launches the ChatGPT app or uses its live video service.",
-  "pub_date": "2026-12-20T05:00:24.898Z",
-  "tag": "cli-v2.47.0",
+  "version": "2.47.1",
+  "notes": "- Remove `/skydive` and its screen request and control code. Restore v2.46.0 behavior, including custom themes and subagent finish times. The matching Aix Code rollback is v0.45.1.",
+  "pub_date": "2026-12-20T16:13:28.885Z",
+  "tag": "cli-v2.47.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajBlcFM3c001ZkxHZUZXTzdaaTdXM1NlODJlMVNNbU83NlB2eWZjMlVNUUN2RmFVUCt0ZGI0RFdBY3ZBVlpRMFoyZStKTnp3WDNPeVd5Z1YzbTFmQWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQyODI0CWZpbGU6YWl4LTIuNDcuMC13aW5kb3dzLXg4Nl82NC5leGUKbkt4RG4rYTNRb0M0Uzh1TmRRZXFwMXQ5RWh1SDJQa1k5TExtTEY5YW51QkNXODRHM2FRUGY1blVRZUxHS1VmYUpjMlA0aXE2NXJXallQTTVpN2Y5RGc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.47.0/aix-2.47.0-windows-x86_64.exe",
-      "sha256": "e336eba39bc353067a4b0e2ac35101b657ecdf1d36ac892d39745bc961945d66"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aaitYS3VqT1ZoOWZqK0N0MFBiWXdRdjNCUWRHcDAwZk9MZ3V0UmhLSFBOYk9KT3EwYm00ekd3Ykh3RnFIQXdqanBMN09tRmZwVGp6M3drSXRxU1J4blFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzMjA4CWZpbGU6YWl4LTIuNDcuMS13aW5kb3dzLXg4Nl82NC5leGUKMzFlV0VuOWxkTHpVWkk2Q2l1YVo5VWlYd3AzZzZENHlGNEg0UVYxMUJyUk92SEJXWFN3K0ZPcXllYm5wK2F6U3huNWV3Um1VOVNkNXpzK09rbVc3QkE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.47.1/aix-2.47.1-windows-x86_64.exe",
+      "sha256": "60d8cab06a5cc2738ea36166778c4349d564fdf13a7dc4b037ea31213e7d13f0"
     }
   }
 }
