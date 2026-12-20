@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.45.0",
-  "notes": "- Add Windows-only Aix Skydive for linked ChatGPT accounts. Open the floating bar from the sidebar or `/skydive`, type or dictate locally, approve screen sharing, then get guidance or review each proposed action. Steer or stop without returning to the main chat.\n- Match the bar, pointer and glow to the selected theme, including E-girl Anime and `areas.skydive` overrides. Configure a global shortcut, mouse speed and instructions. Uses screenshot requests on your ChatGPT plan, not a separate app or live video service. Read-only terminal guidance is available in aix CLI v2.47.0.",
-  "pub_date": "2026-12-20T05:09:03.799Z",
-  "tag": "app-v0.45.0",
+  "version": "0.45.1",
+  "notes": "- Remove Skydive, including its floating window, shortcuts, settings and `/skydive` command. Restore v0.44.0 behavior, including custom themes and subagent finish times. The matching CLI rollback is v2.47.1.",
+  "pub_date": "2026-12-20T16:18:50.006Z",
+  "tag": "app-v0.45.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajU2SVhPSGVLaGV5a2tVdDRhNU1IWG5TZXAxN0RwSkMwdWIyU2N5bVRRbGtxVzdueG9IclRYTDRETmU0R3Y5dEdnMDMvWFN4QlRoN05mUXdBWHd0MWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQzMzM2CWZpbGU6QWl4IENvZGVfMC40NS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjAKQ04xQktHTUlGSDBrWkFKVG4xdkhvV0hOeGRXOHJKSWlyK0RjUTNkeVZHVFE5eVpwd0N1dDdkazlINS9sVWNmaTBLRG1FVzBTNW1pL3A1TDcrdE9mREE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.0/aix-code-0.45.0-x64-setup.exe",
-      "sha256": "197ff101cc89cf06bf60a0d2aef0885795df82f3f2f74c622002a599aa341555"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajI3Q3U1SFpNRlV4K25LTFVpMk53c1FyTWM4YlBRWHQxVDNMZE5iaUpEWHJvWXZnQkswNXFsdHFqNExuQ2E5OWx4SUhjYzA1ZUw0RjM2dHhDbDJZbndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzNTI1CWZpbGU6QWl4IENvZGVfMC40NS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjEKR0w3clhMQ1pocFF5b3QzZkZJQ3pGZXZETzU5VzR5eUQ5YndZUjFwWWZ6MGpoVHJQcDlmOGxVd0pNRGI0SWdFVEQ1aEx1R1oycmlPMW1uUEVvWVRKQnc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.1/aix-code-0.45.1-x64-setup.exe",
+      "sha256": "be48d24c6ad7ac0845aaf47f93251fd8b53dd5dc730f839d16a16d874e65f5d0"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajU2SVhPSGVLaGV5a2tVdDRhNU1IWG5TZXAxN0RwSkMwdWIyU2N5bVRRbGtxVzdueG9IclRYTDRETmU0R3Y5dEdnMDMvWFN4QlRoN05mUXdBWHd0MWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQzMzM2CWZpbGU6QWl4IENvZGVfMC40NS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjAKQ04xQktHTUlGSDBrWkFKVG4xdkhvV0hOeGRXOHJKSWlyK0RjUTNkeVZHVFE5eVpwd0N1dDdkazlINS9sVWNmaTBLRG1FVzBTNW1pL3A1TDcrdE9mREE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.0/aix-code-0.45.0-x64-setup.exe",
-      "sha256": "197ff101cc89cf06bf60a0d2aef0885795df82f3f2f74c622002a599aa341555"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajI3Q3U1SFpNRlV4K25LTFVpMk53c1FyTWM4YlBRWHQxVDNMZE5iaUpEWHJvWXZnQkswNXFsdHFqNExuQ2E5OWx4SUhjYzA1ZUw0RjM2dHhDbDJZbndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzNTI1CWZpbGU6QWl4IENvZGVfMC40NS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjEKR0w3clhMQ1pocFF5b3QzZkZJQ3pGZXZETzU5VzR5eUQ5YndZUjFwWWZ6MGpoVHJQcDlmOGxVd0pNRGI0SWdFVEQ1aEx1R1oycmlPMW1uUEVvWVRKQnc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.1/aix-code-0.45.1-x64-setup.exe",
+      "sha256": "be48d24c6ad7ac0845aaf47f93251fd8b53dd5dc730f839d16a16d874e65f5d0"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajl2NUJBYThJV2toWE1kZVNTQnhmMFJqM0NJS3hRNmZYbk9SWjhsNTd3eHRlQ2N5K2xBT2FjMnpuclc2TEV1ajZBTGdtT1pESjY0VGVhelZnalpzY2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQzMzM2CWZpbGU6QWl4IENvZGVfMC40NS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQ1LjAKcEhyazIybWR3MjZLQk80aHdYVkRDTVdFcmM1QmxSdGJOYlYwY1p4Q29sMlpwdytWZFVGdEZ0ZUJyYkJLUkNZYjZEVjdOUUJ0R0Q1VG1OYlpKUytzREE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.0/aix-code-0.45.0-x64.msi",
-      "sha256": "c458c208cadf6124ee0b7971a71f593bbbf253c3d831cd2a0b5b67beff4c0107"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aaitLUGZKU01JOVFaNTJmZGxmVHRIbE40d0JzMm4vejVaZWVFSllqa3lUd0dwS1JTdzhEdVRTeEhGM0EyRTZMazFheFJFK3RrbWpvR1poalFObmNUaHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzNTI1CWZpbGU6QWl4IENvZGVfMC40NS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQ1LjEKYTZob05KL0tFak9JNUhpbGhpQ2pXa2dXK2dsNis0cG9MSEFlM1pzRmNlVStIb01pUVhNYTVYQXJNK2dkUEd0djU3dzNxN0JKL0twS0hOM01vWFdiRGc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.1/aix-code-0.45.1-x64.msi",
+      "sha256": "2be040b0abc37c20e7b12d930cf00479f9ca877b93df619af26c8040c66c729c"
     }
   }
 }

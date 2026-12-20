@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.45.1 — 2026-12-20
+
+- Remove Skydive, including its floating window, shortcuts, settings and `/skydive` command. Restore v0.44.0 behavior, including custom themes and subagent finish times. The matching CLI rollback is v2.47.1.
+
 ## v0.45.0 — 2026-12-20
 
 - Add Windows-only Aix Skydive for linked ChatGPT accounts. Open the floating bar from the sidebar or `/skydive`, type or dictate locally, approve screen sharing, then get guidance or review each proposed action. Steer or stop without returning to the main chat.
