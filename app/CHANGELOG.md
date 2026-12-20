@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.45.0 — 2026-12-20
+
+- Add Windows-only Aix Skydive for linked ChatGPT accounts. Open the floating bar from the sidebar or `/skydive`, type or dictate locally, approve screen sharing, then get guidance or review each proposed action. Steer or stop without returning to the main chat.
+- Match the bar, pointer and glow to the selected theme, including E-girl Anime and `areas.skydive` overrides. Configure a global shortcut, mouse speed and instructions. Uses screenshot requests on your ChatGPT plan, not a separate app or live video service. Read-only terminal guidance is available in aix CLI v2.47.0.
+
 ## v0.44.0 — 2026-12-18
 
 - Office shows when helpers finished, separately from runtime. Hover the age or open the inspector for the exact local time. New reports retain timestamps when reopened, including helpers that finished while Office was closed.

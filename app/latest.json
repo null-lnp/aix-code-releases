@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.44.0",
-  "notes": "- Office shows when helpers finished, separately from runtime. Hover the age or open the inspector for the exact local time. New reports retain timestamps when reopened, including helpers that finished while Office was closed.\n- Keep System, Light and Dark or choose E-girl Anime, Abyss, Matcha Paper or Ember in Settings → General → Appearance. Add local JSON themes with global and per-area tokens, copy an AI prompt or starter, and reload without restarting. The theme folder is shared with aix CLI v2.46.0.",
-  "pub_date": "2026-12-18T20:26:02.801Z",
-  "tag": "app-v0.44.0",
+  "version": "0.45.0",
+  "notes": "- Add Windows-only Aix Skydive for linked ChatGPT accounts. Open the floating bar from the sidebar or `/skydive`, type or dictate locally, approve screen sharing, then get guidance or review each proposed action. Steer or stop without returning to the main chat.\n- Match the bar, pointer and glow to the selected theme, including E-girl Anime and `areas.skydive` overrides. Configure a global shortcut, mouse speed and instructions. Uses screenshot requests on your ChatGPT plan, not a separate app or live video service. Read-only terminal guidance is available in aix CLI v2.47.0.",
+  "pub_date": "2026-12-20T05:09:03.799Z",
+  "tag": "app-v0.45.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aano5U3lxZm5LTUdiZUw4NlpsMkwzdEpoRFFwOFV2SjFORk50Wk5rR0R0ekI2TlVqSVFJOUpYOEJwNStKZ0hBaTZUYVR3dytQcXE1bG94Z1VqVDJPYndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1NTU2CWZpbGU6QWl4IENvZGVfMC40NC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ0LjAKMkxyV0N6cUZ2S0tiN1NmOEEzYVk0OExGWXc4T0xGR1VPVVpKdXFmeXZ4ZlJSeGQvMnBxbWxUMFNxd1lLbXBIam5TamkrWElmcCtST1VmMkJXZVFxQlE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.44.0/aix-code-0.44.0-x64-setup.exe",
-      "sha256": "0c2098b0b77fd74c395ee4bc0d2036284d82cb279acdac625d83aa2b4e9d2037"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajU2SVhPSGVLaGV5a2tVdDRhNU1IWG5TZXAxN0RwSkMwdWIyU2N5bVRRbGtxVzdueG9IclRYTDRETmU0R3Y5dEdnMDMvWFN4QlRoN05mUXdBWHd0MWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQzMzM2CWZpbGU6QWl4IENvZGVfMC40NS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjAKQ04xQktHTUlGSDBrWkFKVG4xdkhvV0hOeGRXOHJKSWlyK0RjUTNkeVZHVFE5eVpwd0N1dDdkazlINS9sVWNmaTBLRG1FVzBTNW1pL3A1TDcrdE9mREE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.0/aix-code-0.45.0-x64-setup.exe",
+      "sha256": "197ff101cc89cf06bf60a0d2aef0885795df82f3f2f74c622002a599aa341555"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aano5U3lxZm5LTUdiZUw4NlpsMkwzdEpoRFFwOFV2SjFORk50Wk5rR0R0ekI2TlVqSVFJOUpYOEJwNStKZ0hBaTZUYVR3dytQcXE1bG94Z1VqVDJPYndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1NTU2CWZpbGU6QWl4IENvZGVfMC40NC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ0LjAKMkxyV0N6cUZ2S0tiN1NmOEEzYVk0OExGWXc4T0xGR1VPVVpKdXFmeXZ4ZlJSeGQvMnBxbWxUMFNxd1lLbXBIam5TamkrWElmcCtST1VmMkJXZVFxQlE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.44.0/aix-code-0.44.0-x64-setup.exe",
-      "sha256": "0c2098b0b77fd74c395ee4bc0d2036284d82cb279acdac625d83aa2b4e9d2037"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajU2SVhPSGVLaGV5a2tVdDRhNU1IWG5TZXAxN0RwSkMwdWIyU2N5bVRRbGtxVzdueG9IclRYTDRETmU0R3Y5dEdnMDMvWFN4QlRoN05mUXdBWHd0MWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQzMzM2CWZpbGU6QWl4IENvZGVfMC40NS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjAKQ04xQktHTUlGSDBrWkFKVG4xdkhvV0hOeGRXOHJKSWlyK0RjUTNkeVZHVFE5eVpwd0N1dDdkazlINS9sVWNmaTBLRG1FVzBTNW1pL3A1TDcrdE9mREE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.0/aix-code-0.45.0-x64-setup.exe",
+      "sha256": "197ff101cc89cf06bf60a0d2aef0885795df82f3f2f74c622002a599aa341555"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajJsc05lc09QV251VWI1MG5ZbUlRSzRlMnl1MVc4S2xKOG4yNXJyOUZ6aVZPaUx3WnFScDgzcm14dTNoWmwzK3c0RFRvVER4dXlHR2NGeGttSktHeHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1NTU2CWZpbGU6QWl4IENvZGVfMC40NC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQ0LjAKcVh6RjFRT0FjSjhSOGE4MTZ3NlFWdzY1clAwSnlJd2F3TlBNU3M5NXY0UVJuWGtxT3k5K3JQV2RPZUs4T1BnMGIwQ3pCOWRPRHZvVmwxbTdMek5EQnc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.44.0/aix-code-0.44.0-x64.msi",
-      "sha256": "7e3086dcb347bbe22327eea3afc3d6b09e7c4eb1272843cfb0fdfd1af88ac3de"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajl2NUJBYThJV2toWE1kZVNTQnhmMFJqM0NJS3hRNmZYbk9SWjhsNTd3eHRlQ2N5K2xBT2FjMnpuclc2TEV1ajZBTGdtT1pESjY0VGVhelZnalpzY2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQzMzM2CWZpbGU6QWl4IENvZGVfMC40NS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQ1LjAKcEhyazIybWR3MjZLQk80aHdYVkRDTVdFcmM1QmxSdGJOYlYwY1p4Q29sMlpwdytWZFVGdEZ0ZUJyYkJLUkNZYjZEVjdOUUJ0R0Q1VG1OYlpKUytzREE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.0/aix-code-0.45.0-x64.msi",
+      "sha256": "c458c208cadf6124ee0b7971a71f593bbbf253c3d831cd2a0b5b67beff4c0107"
     }
   }
 }
