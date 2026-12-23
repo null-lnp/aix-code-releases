@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.47.5 — 2026-12-23
+
+- Sign in with ChatGPT using `aix login openai --device-auth`, interactive login and account setup, or `c` in `/accounts`. Approve in any browser within 15 minutes. No localhost callback is needed.
+- Find GPT-6.1 Sol in GPT-6 Sol worker searches. Launching an exact model ID still runs that version.
+- Use Daybreak Blue automatically for GPT-6 Astra and GPT-6.1 Sol when the active ChatGPT account offers it, including for workers. Choose **Standard** to opt out.
+- Show the full original question before its answer or timeout in expanded history (`Ctrl+T`), including reopened sessions. Matches Aix Code v0.45.5.
+
 ## v2.47.1 — 2026-12-20
 
 - Remove `/skydive` and its screen request and control code. Restore v2.46.0 behavior, including custom themes and subagent finish times. The matching Aix Code rollback is v0.45.1.

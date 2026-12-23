@@ -1,14 +1,14 @@
 {
   "product": "cli",
-  "version": "2.47.1",
-  "notes": "- Remove `/skydive` and its screen request and control code. Restore v2.46.0 behavior, including custom themes and subagent finish times. The matching Aix Code rollback is v0.45.1.",
-  "pub_date": "2026-12-20T16:13:28.885Z",
-  "tag": "cli-v2.47.1",
+  "version": "2.47.5",
+  "notes": "- Sign in with ChatGPT using `aix login openai --device-auth`, interactive login and account setup, or `c` in `/accounts`. Approve in any browser within 15 minutes. No localhost callback is needed.\n- Find GPT-6.1 Sol in GPT-6 Sol worker searches. Launching an exact model ID still runs that version.\n- Use Daybreak Blue automatically for GPT-6 Astra and GPT-6.1 Sol when the active ChatGPT account offers it, including for workers. Choose **Standard** to opt out.\n- Show the full original question before its answer or timeout in expanded history (`Ctrl+T`), including reopened sessions. Matches Aix Code v0.45.5.",
+  "pub_date": "2026-12-23T22:51:53.214Z",
+  "tag": "cli-v2.47.5",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aaitYS3VqT1ZoOWZqK0N0MFBiWXdRdjNCUWRHcDAwZk9MZ3V0UmhLSFBOYk9KT3EwYm00ekd3Ykh3RnFIQXdqanBMN09tRmZwVGp6M3drSXRxU1J4blFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzMjA4CWZpbGU6YWl4LTIuNDcuMS13aW5kb3dzLXg4Nl82NC5leGUKMzFlV0VuOWxkTHpVWkk2Q2l1YVo5VWlYd3AzZzZENHlGNEg0UVYxMUJyUk92SEJXWFN3K0ZPcXllYm5wK2F6U3huNWV3Um1VOVNkNXpzK09rbVc3QkE9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.47.1/aix-2.47.1-windows-x86_64.exe",
-      "sha256": "60d8cab06a5cc2738ea36166778c4349d564fdf13a7dc4b037ea31213e7d13f0"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aanhYU1BmTjVwaXhReXNMS01mdGFWYisyUmxKdXBMdFlDOXZqTlAxak1ZNyt6U3NLVko5bWlITzJLeWpmejl4M0tVdkFMUThOSEpudWxXM2pFSk5VUVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY2MzEzCWZpbGU6YWl4LTIuNDcuNS13aW5kb3dzLXg4Nl82NC5leGUKcEF6djE3QjVBTktJdisvdDNIakJzR25PY0ZPc0ZQQ2c1Qnh1dGJuUVFVWkovdVQvd0sxQWlvekVPUExKaUNjbWlZZmZqbHo2V2UzYVZhZllxbnFRQlE9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.47.5/aix-2.47.5-windows-x86_64.exe",
+      "sha256": "430ae3563fbf76c703bf03ce3269fa67bafd995b39a13cef6148713f3d942023"
     }
   }
 }
