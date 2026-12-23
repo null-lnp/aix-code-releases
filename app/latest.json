@@ -1,24 +1,24 @@
 {
   "product": "app",
-  "version": "0.45.1",
-  "notes": "- Remove Skydive, including its floating window, shortcuts, settings and `/skydive` command. Restore v0.44.0 behavior, including custom themes and subagent finish times. The matching CLI rollback is v2.47.1.",
-  "pub_date": "2026-12-20T16:18:50.006Z",
-  "tag": "app-v0.45.1",
+  "version": "0.45.5",
+  "notes": "- Sign in with ChatGPT from any browser. Choose **Settings → Providers & accounts → OpenAI → Use a device code** and enter the code on OpenAI's page within 15 minutes. No localhost callback is needed.\n- Find GPT-6.1 Sol in GPT-6 Sol worker searches. Launching an exact model ID still runs that version.\n- Use Daybreak Blue automatically for GPT-6 Astra and GPT-6.1 Sol when the active ChatGPT account offers it, including for workers. Choose **Standard** to opt out.\n- Show the original question above its answer or timeout in expanded tool history, including reopened chats. Completed question cards wrap long prompts instead of cutting them off.",
+  "pub_date": "2026-12-23T22:52:22.136Z",
+  "tag": "app-v0.45.5",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajI3Q3U1SFpNRlV4K25LTFVpMk53c1FyTWM4YlBRWHQxVDNMZE5iaUpEWHJvWXZnQkswNXFsdHFqNExuQ2E5OWx4SUhjYzA1ZUw0RjM2dHhDbDJZbndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzNTI1CWZpbGU6QWl4IENvZGVfMC40NS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjEKR0w3clhMQ1pocFF5b3QzZkZJQ3pGZXZETzU5VzR5eUQ5YndZUjFwWWZ6MGpoVHJQcDlmOGxVd0pNRGI0SWdFVEQ1aEx1R1oycmlPMW1uUEVvWVRKQnc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.1/aix-code-0.45.1-x64-setup.exe",
-      "sha256": "be48d24c6ad7ac0845aaf47f93251fd8b53dd5dc730f839d16a16d874e65f5d0"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aai9jMThoV1dKOTlXc1Bla1RyU2Ywa1dydVAwSDhGS1pvbFVzOG1oRkxwWGtzTVFvZUV2NVg0N2RKZVJnYUpzNzdWb2hqaDVKSldLdnkwSVM3b0ViVlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY2MjQ5CWZpbGU6QWl4IENvZGVfMC40NS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjUKWkNrb0xHVEhYQ3FyaWV6OUFqN0s0Y3QzL3lyQ1IrdkJvbExqRERCSlBVeEltTnRiV0I0L21UWWQvL3JLbGE1OXJWVCtrUGFWYmdGTkwyazhEWmpIQXc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.5/aix-code-0.45.5-x64-setup.exe",
+      "sha256": "571b49a0deda490b1755cd85af1aabb0174fbebb82f12dca87bcd2cf0e7631e6"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aajI3Q3U1SFpNRlV4K25LTFVpMk53c1FyTWM4YlBRWHQxVDNMZE5iaUpEWHJvWXZnQkswNXFsdHFqNExuQ2E5OWx4SUhjYzA1ZUw0RjM2dHhDbDJZbndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzNTI1CWZpbGU6QWl4IENvZGVfMC40NS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjEKR0w3clhMQ1pocFF5b3QzZkZJQ3pGZXZETzU5VzR5eUQ5YndZUjFwWWZ6MGpoVHJQcDlmOGxVd0pNRGI0SWdFVEQ1aEx1R1oycmlPMW1uUEVvWVRKQnc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.1/aix-code-0.45.1-x64-setup.exe",
-      "sha256": "be48d24c6ad7ac0845aaf47f93251fd8b53dd5dc730f839d16a16d874e65f5d0"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aai9jMThoV1dKOTlXc1Bla1RyU2Ywa1dydVAwSDhGS1pvbFVzOG1oRkxwWGtzTVFvZUV2NVg0N2RKZVJnYUpzNzdWb2hqaDVKSldLdnkwSVM3b0ViVlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY2MjQ5CWZpbGU6QWl4IENvZGVfMC40NS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjUKWkNrb0xHVEhYQ3FyaWV6OUFqN0s0Y3QzL3lyQ1IrdkJvbExqRERCSlBVeEltTnRiV0I0L21UWWQvL3JLbGE1OXJWVCtrUGFWYmdGTkwyazhEWmpIQXc9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.5/aix-code-0.45.5-x64-setup.exe",
+      "sha256": "571b49a0deda490b1755cd85af1aabb0174fbebb82f12dca87bcd2cf0e7631e6"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aaitLUGZKU01JOVFaNTJmZGxmVHRIbE40d0JzMm4vejVaZWVFSllqa3lUd0dwS1JTdzhEdVRTeEhGM0EyRTZMazFheFJFK3RrbWpvR1poalFObmNUaHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzNTI1CWZpbGU6QWl4IENvZGVfMC40NS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQ1LjEKYTZob05KL0tFak9JNUhpbGhpQ2pXa2dXK2dsNis0cG9MSEFlM1pzRmNlVStIb01pUVhNYTVYQXJNK2dkUEd0djU3dzNxN0JKL0twS0hOM01vWFdiRGc9PQo=",
-      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.1/aix-code-0.45.1-x64.msi",
-      "sha256": "2be040b0abc37c20e7b12d930cf00479f9ca877b93df619af26c8040c66c729c"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSEZYYXFrdW5aai9pUG1ZWURBRzRMSkx1QWFsUjJrL0pLNmFXSnJXSGFKKzBkY05hZGFjazBJOGg3VmFQNnpKaTFhQkx4M1BBMzJiLzJIUG5GSkN6MC9GdGUxNWxhN2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY2MjQ5CWZpbGU6QWl4IENvZGVfMC40NS41X3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQ1LjUKQUpmMk52YzVrbFA2K3RxdFViRXQ0eEZaWm9tSngzMTJhTWtodFdQN05yRkhWL3dHUkRTZFFYL0tHaEt1cHI5NTJrSnFqcnBYWWYwcEU1eVlaSWI1Q0E9PQo=",
+      "url": "https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.5/aix-code-0.45.5-x64.msi",
+      "sha256": "7cfc21d9cf0a10ef25bcb729ea8d508c7b3f9d0ddf5db737ca461292f4e8e7a0"
     }
   }
 }

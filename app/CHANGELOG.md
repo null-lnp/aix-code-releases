@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.45.5 — 2026-12-23
+
+- Sign in with ChatGPT from any browser. Choose **Settings → Providers & accounts → OpenAI → Use a device code** and enter the code on OpenAI's page within 15 minutes. No localhost callback is needed.
+- Find GPT-6.1 Sol in GPT-6 Sol worker searches. Launching an exact model ID still runs that version.
+- Use Daybreak Blue automatically for GPT-6 Astra and GPT-6.1 Sol when the active ChatGPT account offers it, including for workers. Choose **Standard** to opt out.
+- Show the original question above its answer or timeout in expanded tool history, including reopened chats. Completed question cards wrap long prompts instead of cutting them off.
+
 ## v0.45.1 — 2026-12-20
 
 - Remove Skydive, including its floating window, shortcuts, settings and `/skydive` command. Restore v0.44.0 behavior, including custom themes and subagent finish times. The matching CLI rollback is v2.47.1.

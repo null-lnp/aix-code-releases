@@ -9,7 +9,7 @@ update manifests both apps read.
 <!-- latest:start -->
 | Product | Version | Released | Downloads |
 | --- | --- | --- | --- |
-| Aix Code | [0.45.1](https://github.com/null-lnp/aix-code-releases/releases/tag/app-v0.45.1) | 2026-12-20 | [aix-code-0.45.1-x64-setup.exe](https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.1/aix-code-0.45.1-x64-setup.exe) · [aix-code-0.45.1-x64.msi](https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.1/aix-code-0.45.1-x64.msi) |
+| Aix Code | [0.45.5](https://github.com/null-lnp/aix-code-releases/releases/tag/app-v0.45.5) | 2026-12-23 | [aix-code-0.45.5-x64-setup.exe](https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.5/aix-code-0.45.5-x64-setup.exe) · [aix-code-0.45.5-x64.msi](https://github.com/null-lnp/aix-code-releases/releases/download/app-v0.45.5/aix-code-0.45.5-x64.msi) |
 | aix CLI | [2.47.5](https://github.com/null-lnp/aix-code-releases/releases/tag/cli-v2.47.5) | 2026-12-23 | [aix-2.47.5-windows-x86_64.exe](https://github.com/null-lnp/aix-code-releases/releases/download/cli-v2.47.5/aix-2.47.5-windows-x86_64.exe) |
 <!-- latest:end -->
 
